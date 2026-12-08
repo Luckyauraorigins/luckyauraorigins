@@ -71,8 +71,11 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px 60px;display:fl
 .hero-badge{background:#fff;border:1px solid var(--border);padding:20px 28px;}
 .hero-badge-num{font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:700;color:var(--turmeric);line-height:1;}
 .hero-badge-label{font-size:12px;font-weight:400;color:var(--text-muted);letter-spacing:0.06em;margin-top:4px;}
-.hero-origin-strip{position:absolute;bottom:0;left:0;right:0;background:var(--dark);color:var(--cream);padding:16px 60px;display:flex;gap:40px;align-items:center;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;}
-.origin-dot{display:flex;align-items:center;gap:8px;}
+.hero-origin-strip{position:absolute;bottom:0;left:0;right:0;background:var(--dark);color:var(--cream);padding:16px 0;overflow:hidden;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;}
+.marquee-track{display:flex;width:max-content;animation:marquee 25s linear infinite;}
+.marquee-track:hover{animation-play-state:paused;}
+.origin-dot{display:flex;align-items:center;gap:8px;padding-right:40px;white-space:nowrap;}
+@keyframes marquee{from{transform:translateX(0);}to{transform:translateX(-50%);}}
 .origin-dot::before{content:'';width:6px;height:6px;background:var(--turmeric);border-radius:50%;}
 
 
@@ -101,7 +104,7 @@ section{padding:var(--section-pad);scroll-margin-top:80px;}
 .product-desc{font-size:13px;color:var(--text-muted);line-height:1.6;margin-bottom:20px;}
 .product-tags{display:flex;flex-wrap:wrap;gap:6px;}
 .tag{font-size:10px;letter-spacing:0.08em;text-transform:uppercase;padding:4px 10px;border:1px solid var(--border);color:var(--earth);}
-.product-img{width:100%;height:200px;object-fit:cover;display:block;margin-bottom:20px;}
+.product-img{width:100%;height:320px;object-fit:cover;display:block;margin-bottom:20px;}
 .product-img-placeholder{width:100%;height:200px;background:linear-gradient(135deg,var(--cream) 0%,rgba(200,132,26,0.08) 100%);display:flex;align-items:center;justify-content:center;margin-bottom:20px;font-size:48px;}
 
 /* ── WHY US ── */
@@ -294,7 +297,7 @@ footer{background:var(--dark-mid);padding:40px 60px;display:flex;justify-content
   #hero{grid-template-columns:1fr;min-height:auto;padding-top:70px;}
   .hero-left{padding:60px 24px 40px;}
   .hero-right{min-height:280px;}
-  .hero-origin-strip{position:static;padding:14px 24px;gap:20px;flex-wrap:wrap;}
+  .hero-origin-strip{position:static;padding:14px 0;}
   section{padding:64px 24px;}
   #trust{flex-direction:column;align-items:flex-start;gap:16px;padding:24px;}
   .products-grid{grid-template-columns:1fr;}
@@ -371,12 +374,19 @@ footer{background:var(--dark-mid);padding:40px 60px;display:flex;justify-content
     </div>
   </div>
   <div class="hero-origin-strip">
+  <div class="marquee-track">
+    <div class="origin-dot">Erode Turmeric</div>
+    <div class="origin-dot">High Curcumin 3–5%</div>
+    <div class="origin-dot">South Indian Moringa</div>
+    <div class="origin-dot">Food Grade</div>
+    <div class="origin-dot">Private Label Available</div>
     <div class="origin-dot">Erode Turmeric</div>
     <div class="origin-dot">High Curcumin 3–5%</div>
     <div class="origin-dot">South Indian Moringa</div>
     <div class="origin-dot">Food Grade</div>
     <div class="origin-dot">Private Label Available</div>
   </div>
+</div>
 </section>
 
 <!-- TRUST BAR -->
@@ -397,7 +407,7 @@ footer{background:var(--dark-mid);padding:40px 60px;display:flex;justify-content
   <p class="section-sub">Sourced from trusted farms across South India and packed for global markets. Every shipment is backed by a batch-specific Certificate of Analysis.</p>
   <div class="products-grid">
     <div class="product-card reveal">
-      <img src="images/turmeric.jpg" alt="Erode Turmeric" class="product-img"
+      <img src="Turmeric.jpg" alt="Erode Turmeric" class="product-img"
      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
 <div class="product-img-placeholder" style="display:none">🌿</div>
       <div class="product-origin">Erode, Tamil Nadu</div>
@@ -410,7 +420,7 @@ footer{background:var(--dark-mid);padding:40px 60px;display:flex;justify-content
       </div>
     </div>
     <div class="product-card reveal">
-      <img src="images/moringa.jpg" alt="South Indian Moringa" class="product-img"
+      <img src="Moringa.jpg" alt="South Indian Moringa" class="product-img"
      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
 <div class="product-img-placeholder" style="display:none">🌱</div>
       <div class="product-origin">South Tamil Nadu</div>
@@ -515,6 +525,7 @@ footer{background:var(--dark-mid);padding:40px 60px;display:flex;justify-content
         <div class="market-item reveal"><div><div class="market-name">GCC / Middle East</div><div class="market-region">Halal documentation available · UAE, Saudi Arabia, Qatar</div></div><div class="market-flag">🇦🇪</div></div>
         <div class="market-item reveal"><div><div class="market-name">United Kingdom</div><div class="market-region">UK import documentation supported</div></div><div class="market-flag">🇬🇧</div></div>
         <div class="market-item reveal"><div><div class="market-name">Southeast Asia</div><div class="market-region">Singapore · Malaysia · Indonesia</div></div><div class="market-flag">🌏</div></div>
+        <div class="market-item reveal"><div><div class="market-name">All Other Markets</div><div class="market-region">Based On requirement</div></div><div class="market-flag">🌐</div></div>    
       </div>
     </div>
     <div class="market-products-col">
@@ -541,7 +552,7 @@ footer{background:var(--dark-mid);padding:40px 60px;display:flex;justify-content
       </div>
       <div style="margin-top:48px;padding:28px;background:var(--cream);border-left:3px solid var(--turmeric);">
         <p style="font-family:'Cormorant Garamond',serif;font-size:18px;font-style:italic;line-height:1.6;color:var(--earth);">"From farm to foreign port, we don't just ship products. We ship trust."</p>
-        <p style="font-size:12px;margin-top:12px;color:var(--text-muted);letter-spacing:0.06em;text-transform:uppercase;">— The Founders: Rajesh Kanna RR, Founder &amp; Managing Director · Divia AS, Co-Founder &amp; Operations Director</p>
+        <p style="font-size:12px;margin-top:12px;color:var(--text-muted);letter-spacing:0.06em;text-transform:uppercase;">— The Founders: Rajesh Kanna RR, Founder &amp; Managing Director <br> — Divia AS, Co-Founder &amp; Operations Director</p>
       </div>
     </div>
   </div>
@@ -558,7 +569,7 @@ footer{background:var(--dark-mid);padding:40px 60px;display:flex;justify-content
         <div><div class="contact-item-label">Email</div><div class="contact-item-val"><a href="mailto:export@luckyauraorigins.com">export@luckyauraorigins.com</a></div></div>
         <div><div class="contact-item-label">WhatsApp / Phone</div><div class="contact-item-val"><a href="https://wa.me/919940111809">+91 9940 111 809</a></div></div>
         <div><div class="contact-item-label">Base of Operations</div><div class="contact-item-val">Pondicherry, India</div></div>
-        <div><div class="contact-item-label">Registrations</div><div class="contact-item-val">IEC: AANFL6073D<br>GSTIN: 34AANFL6073D1ZA</div></div>
+        <div><div class="contact-item-label">Registrations</div><div class="contact-item-val"><a href="docs/IEC-Certificate.pdf" download="Lucky-Aura-Origins-IEC-Certificate.pdf" class="reg-link" title="Download IEC certificate">IEC: AANFL6073D ⬇</a><br>GSTIN: 34AANFL6073D1ZA</div></div>
       </div>
     </div>
     <div>
