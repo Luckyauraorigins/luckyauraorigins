@@ -1,1032 +1,1465 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="color-scheme" content="light only"/>
+  <meta name="darkreader-lock"/>
+  <title>Lucky Aura Origins — Premium Turmeric & Moringa from South India</title>
+  <meta name="description" content="Lucky Aura Origins exports premium Erode turmeric and South Indian moringa with batch-wise lab reports, full export documentation and FOB, CIF and DAP terms."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Lucky Aura Origins — Premium Turmeric & Moringa from South India"/>
+  <meta property="og:description" content="Export-ready Erode turmeric and South Indian moringa. Batch-wise COA, full documentation, FOB / CIF / DAP."/>
+  <link rel="icon" href="Primary Logo.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <style>
+  :root{
+    color-scheme:light;
+      /* 60-30-10 colour rule: change the brand palette only in these 3 lines */
+    --c60:#FBF9EE;   /* 60% dominant: warm cream */
+    --c30:#1C1712;   /* 30% secondary: deep brown */
+    --c10:#c08019;   /* 10% accent: gold */
+    --warm:var(--c60);--cream:#F7F2E8;
+    --dark:var(--c30);--dark2:#2E2519;--earth:#6B4E2A;--muted:#7A6D5E;
+    --gold:var(--c10);--gold-l:#E8A833;
+    --line:rgba(28,23,18,.12);--r:16px;--pad:96px 60px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'DM Sans',sans-serif;background:var(--warm);color:var(--dark);overflow-x:hidden;line-height:1.5;}
+  img{max-width:100%;}
+  a{color:inherit;}
+  :focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
+  .hidden{display:none !important;}
+  section{padding:var(--pad);scroll-margin-top:76px;}
+  .wrap{max-width:1200px;margin:0 auto;}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;}
+  .eyebrow::before{content:'';width:24px;height:1px;background:currentColor;}
+  h2.title{font-family:'Cormorant Garamond',serif;font-size:clamp(34px,4.2vw,56px);font-weight:600;line-height:1.08;margin-bottom:16px;}
+  h2.title em{font-style:italic;color:var(--gold);}
+  .lead{font-size:16px;color:var(--muted);line-height:1.7;max-width:600px;margin-bottom:48px;}
+  .center{text-align:center;margin-left:auto;margin-right:auto;}
+  .center .eyebrow{justify-content:center;}
 
-Index · HTML
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Lucky Aura Origins — Premium Turmeric & Moringa from South India</title>
-<meta name="description" content="Lucky Aura Origins exports premium Erode turmeric and South Indian moringa with batch-wise lab reports, full export documentation and FOB, CIF and DAP terms."/>
-<meta property="og:type" content="website"/>
-<meta property="og:title" content="Lucky Aura Origins — Premium Turmeric & Moringa from South India"/>
-<meta property="og:description" content="Export-ready Erode turmeric and South Indian moringa. Batch-wise COA, full documentation, FOB / CIF / DAP."/>
-<link rel="icon" href="Primary Logo.png"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet"/>
-<style>
-:root {
-  --cream:#F7F2E8;--warm-white:#FBF9EE;--turmeric:#C8841A;--turmeric-light:#E8A833;
-  --dark:#1C1712;--dark-mid:#2E2519;--earth:#6B4E2A;--earth-light:#A0734A;
-  --sage:#4A5E3A;--sage-light:#7A9060;--text-muted:#7A6D5E;
-  --border:rgba(28,23,18,0.12);--section-pad:100px 60px;
-}
-*{margin:0;padding:0;box-sizing:border-box;}
-html{scroll-behavior:smooth;}
-body{font-family:'DM Sans',sans-serif;background:var(--warm-white);color:var(--dark);overflow-x:hidden;}
-:focus-visible{outline:2px solid var(--turmeric);outline-offset:3px;}
- 
-/* ── PAGE SWITCHING ── */
-#page-main,#page-orders{display:block;}
-#page-main.hidden,#page-orders.hidden{display:none;}
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--dark);color:var(--cream);border:none;border-radius:999px;padding:15px 30px;font:700 13px 'DM Sans',sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .2s,transform .2s;}
+  .btn:hover{background:var(--gold);transform:translateY(-2px);}
+  .btn-gold{background:var(--gold);color:var(--dark);}
+  .btn-gold:hover{background:var(--earth);}
+  .btn-ghost{background:transparent;color:var(--dark);border:1.5px solid var(--dark);}
+  .btn-ghost:hover{background:var(--dark);color:var(--cream);}
+  .btn-sm{padding:10px 18px;font-size:11px;}
+  .link{color:var(--dark);font-weight:700;font-size:13px;text-decoration:none;cursor:pointer;border-bottom:1.5px solid var(--gold);}
+  .link:hover{color:var(--earth);}
 
-/* ── NAV (shared) ── */
-nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px 60px;display:flex;align-items:center;justify-content:space-between;background:#FBF9EE;backdrop-filter:blur(12px);border-bottom:1px solid var(--border);transition:padding 0.3s;}
-.nav-logo{cursor:pointer;display:flex;align-items:center;gap:12px;}
-.nav-logo .brand-logo-img{height:48px;width:auto;display:block;object-fit:contain;border-radius:6px;}
-.brand-logo-img{height:48px;width:auto;display:block;object-fit:contain;}
-.brand-text{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:700;color:var(--dark);letter-spacing:0.02em;white-space:nowrap;}
-.brand-text span{color:var(--turmeric);}
-.footer-logo{cursor:pointer;display:flex;align-items:center;gap:10px;}
-.footer-logo .brand-logo-img{height:36px;background:transparent;}
-.footer-logo .brand-text{color:var(--cream);font-size:17px;}
-.nav-links{display:flex;gap:36px;list-style:none;}
-.nav-links a{font-size:13px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-muted);text-decoration:none;transition:color 0.2s;}
-.nav-links a:hover{color:var(--dark);}
-.nav-cta{background:var(--turmeric);color:#fff;border:none;padding:11px 24px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;cursor:pointer;transition:background 0.2s;text-decoration:none;display:inline-block;}
-.nav-cta:hover{background:var(--earth);}
-.mob-toggle{display:none;background:none;border:none;font-size:22px;cursor:pointer;color:var(--dark);}
-/* Back link shown only on orders page */
-.nav-back{display:none;font-size:13px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;color:var(--text-muted);cursor:pointer;border:none;background:none;transition:color 0.2s;padding:0;}
-.nav-back:hover{color:var(--turmeric);}
-.nav-back::before{content:'← ';}
+  /* nav */
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 60px;background:#FBF9EE;border-bottom:1px solid var(--line);}
+  .logo{display:flex;align-items:center;gap:12px;cursor:pointer;text-decoration:none;}
+  .logo img{height:46px;width:auto;object-fit:contain;display:block;}
+  .brand{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:700;letter-spacing:.02em;white-space:nowrap;color:var(--dark);}
+  .brand span{color:var(--gold);}
+  .tm{font-size:.4em;font-weight:400;vertical-align:super;margin-left:2px;letter-spacing:0;color:inherit !important;}
+  .nav-links{display:flex;gap:18px;list-style:none;}
+  .nav-links a{font-size:12.5px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);text-decoration:none;cursor:pointer;transition:color .2s;white-space:nowrap;}
+  .nav-links a:hover{color:var(--dark);}
+  .nav-right{display:flex;align-items:center;gap:10px;}
+  .nav-right .btn{white-space:nowrap;}
+  .burger{display:none;background:none;border:none;font-size:24px;cursor:pointer;color:var(--dark);}
+  .nav-back{display:none;background:none;border:none;font:700 12px 'DM Sans',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);cursor:pointer;}
+  .nav-back:hover{color:var(--gold);}
 
-/* ── HERO ── */
-#hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;padding-top:90px;position:relative;overflow:hidden;}
-.hero-left{display:flex;flex-direction:column;justify-content:center;padding:80px 60px;position:relative;z-index:2;}
-.hero-eyebrow{font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--turmeric);margin-bottom:24px;display:flex;align-items:center;gap:10px;}
-.hero-eyebrow::before{content:'';display:block;width:30px;height:1px;background:var(--turmeric);}
-.hero-heading{font-family:'Cormorant Garamond',serif;font-size:clamp(48px,5vw,72px);font-weight:600;line-height:1.05;margin-bottom:28px;color:var(--dark);}
-.hero-heading em{font-style:italic;color:var(--turmeric);}
-.hero-sub{font-size:16px;line-height:1.7;color:var(--text-muted);max-width:420px;margin-bottom:44px;}
-.hero-actions{display:flex;gap:16px;align-items:center;}
-.btn-primary{background:var(--dark);color:var(--cream);padding:16px 36px;font-size:13px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;transition:background 0.2s;cursor:pointer;border:none;font-family:'DM Sans',sans-serif;}
-.btn-primary:hover{background:var(--turmeric);}
-.btn-outline{color:var(--earth);font-size:13px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--earth);padding-bottom:2px;transition:color 0.2s,border-color 0.2s;}
-.btn-outline:hover{color:var(--turmeric);border-color:var(--turmeric);}
-.hero-right{position:relative;background:var(--cream);display:flex;align-items:center;justify-content:center;overflow:hidden;}
-.hero-visual{width:100%;height:100%;background:linear-gradient(135deg,#C8841A22 0%,#6B4E2A11 50%,#4A5E3A11 100%);display:flex;align-items:center;justify-content:center;position:relative;}
-.hero-pattern{position:absolute;inset:0;opacity:0.06;background-image:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%236B4E2A' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");}
-.hero-badge-group{display:flex;flex-direction:column;gap:16px;padding:40px;z-index:2;}
-.hero-badge{background:#fff;border:1px solid var(--border);padding:20px 28px;}
-.hero-badge-num{font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:700;color:var(--turmeric);line-height:1;}
-.hero-badge-label{font-size:12px;font-weight:400;color:var(--text-muted);letter-spacing:0.06em;margin-top:4px;}
-.hero-origin-strip{position:absolute;bottom:0;left:0;right:0;background:var(--dark);color:var(--cream);padding:16px 0;overflow:hidden;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;}
-.marquee-track{display:flex;width:max-content;animation:marquee 25s linear infinite;}
-.marquee-track:hover{animation-play-state:paused;}
-.origin-dot{display:flex;align-items:center;gap:8px;padding-right:40px;white-space:nowrap;}
-@keyframes marquee{from{transform:translateX(0);}to{transform:translateX(-50%);}}
-.origin-dot::before{content:'';width:6px;height:6px;background:var(--turmeric);border-radius:50%;}
+  /* hero */
+  #hero{padding:130px 60px 70px;background:radial-gradient(circle at 85% 20%,rgba(232,168,51,.10),transparent 45%),var(--warm);}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;}
+  .pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:12px;font-weight:500;color:var(--earth);margin-bottom:24px;}
+  .hero h1,#hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(46px,6vw,84px);font-weight:600;line-height:1.02;margin-bottom:24px;}
+  #hero h1 em{font-style:italic;color:var(--gold);}
+  .hero-sub{font-size:17px;color:var(--muted);line-height:1.7;max-width:520px;margin-bottom:34px;}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:28px;}
+  .promo{display:inline-flex;align-items:center;gap:10px;background:rgba(200,132,26,.12);border:1px solid rgba(200,132,26,.35);border-radius:12px;padding:12px 18px;font-size:13px;color:var(--earth);cursor:pointer;text-decoration:none;}
+  .promo b{color:var(--gold);}
+  .promo:hover{background:rgba(200,132,26,.2);}
+  .hero-visual{position:relative;height:540px;}
+  .hv{position:absolute;border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(28,23,18,.18);background:linear-gradient(135deg,var(--cream),rgba(200,132,26,.18));display:flex;align-items:center;justify-content:center;font-size:64px;}
+  .hv img{width:100%;height:100%;object-fit:cover;display:block;}
+  .hv1{top:0;left:0;width:68%;height:62%;}
+  .hv2{bottom:0;right:0;width:62%;height:56%;}
+  .chip{position:absolute;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:0 12px 30px rgba(28,23,18,.12);font-size:12px;color:var(--muted);z-index:3;}
+  .chip b{display:block;font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--gold);line-height:1;}
+  .chip1{top:58%;left:-10px;}
+  .chip2{top:6%;left:60%;right:auto;}
+
+  /* ticker */
+  .ticker{background:var(--dark);color:var(--cream);overflow:hidden;padding:16px 0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;}
+  .track{display:flex;width:max-content;animation:scroll 32s linear infinite;}
+  .ticker:hover .track{animation-play-state:paused;}
+  .track span{display:flex;align-items:center;gap:10px;padding-right:44px;white-space:nowrap;}
+  .track span::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold);}
+  @keyframes scroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+  /* trust + stats */
+  .trust{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:56px;}
+  .trust span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-size:13px;font-weight:500;color:var(--earth);}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:64px;}
+  .stat{background:var(--cream);border:1px solid var(--line);border-radius:var(--r);padding:28px;text-align:center;}
+  .stat-num{font-family:'Cormorant Garamond',serif;font-size:56px;font-weight:700;color:var(--dark);line-height:1;}
+  .stat-label{font-size:13px;color:var(--muted);margin-top:8px;}
+
+  /* cards */
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:32px;transition:transform .3s,box-shadow .3s;}
+  .card:hover{transform:translateY(-4px);box-shadow:0 20px 50px rgba(28,23,18,.1);}
+  .card .n{font-family:'Cormorant Garamond',serif;font-size:44px;font-weight:700;color:rgba(28,23,18,.16);line-height:1;margin-bottom:14px;}
+  .card h3{font-size:18px;font-weight:700;margin-bottom:10px;}
+  .card p{font-size:14px;color:var(--muted);line-height:1.7;}
+
+  /* products */
+  #products{background:var(--cream);}
+  .pcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;}
+  .pcard:hover{transform:translateY(-5px);box-shadow:0 22px 55px rgba(28,23,18,.12);}
+  .pimg{height:210px;background:linear-gradient(135deg,var(--cream),rgba(200,132,26,.16));display:flex;align-items:center;justify-content:center;font-size:56px;overflow:hidden;}
+  .pimg img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s;}
+  .pcard:hover .pimg img{transform:scale(1.06);}
+  .pimg.noimg::after{content:attr(data-emoji);}
+  .pbody{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1;}
+  .ptag{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-weight:700;}
+  .pbody h3{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;}
+  .pbody p{font-size:14px;color:var(--muted);line-height:1.65;}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;}
+  .chips span{font-size:10px;letter-spacing:.07em;text-transform:uppercase;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--earth);}
+  .pact{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:12px;}
+  .pcard.cta{background:var(--dark);color:var(--cream);justify-content:center;padding:36px;gap:14px;}
+  .pcard.cta h3{font-family:'Cormorant Garamond',serif;font-size:30px;}
+  .pcard.cta p{color:rgba(247,242,232,.65);font-size:14px;line-height:1.7;}
+
+  /* process */
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 22px;position:relative;}
+  .step .no{width:44px;height:44px;border-radius:50%;background:var(--dark);color:var(--cream);display:flex;align-items:center;justify-content:center;font:700 18px 'Cormorant Garamond',serif;margin-bottom:16px;}
+  .step h3{font-size:15px;margin-bottom:8px;}
+  .step p{font-size:13px;color:var(--muted);line-height:1.65;}
+
+  /* compare */
+  #compare{background:var(--dark);color:var(--cream);}
+  #compare .lead{color:rgba(247,242,232,.65);}
+  .cmp{width:100%;border-collapse:separate;border-spacing:0;border-radius:var(--r);overflow:hidden;border:1px solid rgba(247,242,232,.14);}
+  .cmp th,.cmp td{padding:18px 22px;text-align:left;font-size:14px;border-bottom:1px solid rgba(247,242,232,.1);}
+  .cmp thead th{background:rgba(247,242,232,.06);font-size:12px;letter-spacing:.1em;text-transform:uppercase;}
+  .cmp thead th.us{background:var(--gold);color:var(--dark);}
+  .cmp td:first-child{font-weight:700;}
+  .cmp td.us{color:var(--gold-l);background:rgba(200,132,26,.08);}
+  .cmp td.them{color:rgba(247,242,232,.55);}
+  .cmp tr:last-child td{border-bottom:none;}
+  .cmp-note{font-size:12px;color:rgba(247,242,232,.45);margin-top:14px;}
+
+  /* guide */
+  #guide{background:var(--cream);}
+  .glance{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:40px;}
+  .gc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;}
+  .gc b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--earth);margin-bottom:8px;}
+  .gc div{font-size:14px;line-height:1.55;}
+  .gc a{color:var(--gold);cursor:pointer;border-bottom:1px solid var(--gold);}
+  h3.sub{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:600;margin:36px 0 18px;}
+  .tbl-wrap{overflow-x:auto;border-radius:var(--r);border:1px solid var(--line);background:#fff;}
+  .tbl{width:100%;border-collapse:collapse;min-width:640px;}
+  .tbl th{background:var(--dark);color:var(--cream);padding:14px 18px;text-align:left;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;}
+  .tbl td{padding:14px 18px;font-size:14px;border-bottom:1px solid var(--line);color:var(--muted);}
+  .tbl td:first-child{font-weight:700;color:var(--dark);}
+  .note{font-size:11px;color:var(--muted);margin-top:12px;line-height:1.6;}
+  .badges{display:flex;flex-wrap:wrap;gap:10px;}
+  .badges span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:12px;font-weight:500;color:var(--earth);}
+
+  /* markets */
+  .mk{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;}
+  .mrow{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);}
+  .mrow b{font-size:16px;display:block;}
+  .mrow small{font-size:12px;color:var(--muted);}
+  .mrow .fl{font-size:26px;}
+  .quote{margin-top:36px;padding:26px;background:var(--cream);border-left:3px solid var(--gold);border-radius:0 12px 12px 0;}
+  .quote p{font-family:'Cormorant Garamond',serif;font-size:19px;font-style:italic;color:var(--earth);line-height:1.6;}
+  .quote small{display:block;margin-top:12px;font-size:12px;color:var(--muted);letter-spacing:.05em;text-transform:uppercase;}
+  .sub2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:26px 0 12px;font-weight:700;}
+
+  /* faq */
+  #faq{background:var(--cream);}
+  .faq{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:12px;}
+  .faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 24px;}
+  .faq summary{list-style:none;cursor:pointer;padding:20px 0;font-weight:700;font-size:16px;display:flex;justify-content:space-between;gap:16px;align-items:center;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:'+';font-size:24px;color:var(--gold);transition:transform .2s;}
+  .faq details[open] summary::after{transform:rotate(45deg);}
+  .faq details p{padding:0 0 22px;color:var(--muted);font-size:14.5px;line-height:1.75;}
+
+  /* contact */
+  #contact{background:var(--dark);color:var(--cream);}
+  #contact .lead{color:rgba(247,242,232,.65);}
+  .ct{display:grid;grid-template-columns:1fr 1fr;gap:64px;}
+  .ct-btns{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:36px;}
+  .btn-wa{background:#25D366;color:#fff;}
+  .btn-wa:hover{background:#1ebe5b;}
+  .btn-line{background:transparent;color:var(--cream);border:1.5px solid rgba(247,242,232,.4);}
+  .btn-line:hover{background:var(--cream);color:var(--dark);}
+  .info{display:flex;flex-direction:column;gap:24px;}
+  .info small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(247,242,232,.45);margin-bottom:5px;}
+  .info div{font-size:16px;}
+  .info a{color:var(--gold-l);text-decoration:none;}
+  .form{display:flex;flex-direction:column;gap:14px;}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .fld{display:flex;flex-direction:column;gap:6px;}
+  .fld label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(247,242,232,.55);}
+  .in{background:rgba(247,242,232,.06);border:1px solid rgba(247,242,232,.16);border-radius:12px;color:var(--cream);padding:14px 16px;font:14px 'DM Sans',sans-serif;outline:none;appearance:none;-webkit-appearance:none;width:100%;transition:border-color .2s;}
+  .in:focus{border-color:var(--gold);}
+  .in::placeholder{color:rgba(247,242,232,.35);}
+  .in option{background:var(--dark);}
+  textarea.in{min-height:110px;resize:vertical;}
+  .ok{display:none;padding:14px 18px;background:rgba(247,242,232,.1);border:1px solid rgba(247,242,232,.3);border-radius:12px;font-size:14px;}
+
+  /* orders page */
+  .o-hero{background:var(--dark);color:var(--cream);padding:130px 60px 60px;}
+  .o-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(38px,5vw,64px);font-weight:600;line-height:1.05;margin-bottom:14px;}
+  .o-hero h1 em{font-style:italic;color:var(--gold-l);}
+  .o-hero p{color:rgba(247,242,232,.65);max-width:580px;line-height:1.7;}
+  .o-hero .eyebrow{color:var(--gold-l);}
+  /* gold text on dark sections uses the lighter gold for contrast */
+  #compare .eyebrow,#contact .eyebrow,#compare h2.title em,#contact h2.title em,.pcard.cta .ptag{color:var(--gold-l);}
+  .pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;}
+  .pills span{background:rgba(200,132,26,.15);border:1px solid rgba(200,132,26,.35);border-radius:999px;padding:8px 16px;font-size:12px;color:var(--gold-l);letter-spacing:.05em;text-transform:uppercase;}
+  .tabs{background:var(--cream);border-bottom:1px solid var(--line);padding:0 60px;display:flex;position:sticky;top:75px;z-index:90;overflow-x:auto;}
+  .tab{padding:18px 26px;font:700 12.5px 'DM Sans',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:none;border:none;border-bottom:2px solid transparent;cursor:pointer;white-space:nowrap;}
+  .tab.active{color:var(--gold);border-bottom-color:var(--gold);}
+  .panel{display:none;padding:64px 60px;background:var(--warm);}
+  .panel.active{display:block;}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;}
+  .side{display:flex;flex-direction:column;gap:20px;} 
+  .box{background:var(--cream);border:1px solid var(--line);border-radius:var(--r);padding:26px;}
+  .box h4{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:600;margin-bottom:10px;}
+  .box p{font-size:13px;color:var(--muted);line-height:1.7;}
+  .box ul{list-style:none;display:flex;flex-direction:column;gap:8px;margin-top:10px;}
+  .box li{font-size:13px;color:var(--muted);display:flex;gap:8px;}
+  .box li::before{content:'✓';color:var(--earth);font-weight:700;}
+  .est{display:flex;flex-direction:column;gap:12px;margin-top:16px;}
+  .est .in{background:#fff;color:var(--dark);border:1px solid var(--line);}
+  .est .in::placeholder{color:#a79b8c;}
+  .est .in option{background:#fff;}
+  .est .qrow{display:grid;grid-template-columns:1fr 110px;gap:10px;}
+  .incoterm{padding:12px 14px;background:var(--warm);border:1px solid var(--line);border-radius:10px;margin-top:10px;}
+  .incoterm b{display:block;font-size:13px;color:var(--dark);}
+  .incoterm small{font-size:12px;color:var(--muted);}
+  .tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+  .tcard{background:var(--cream);border:1px solid var(--line);border-radius:var(--r);padding:28px;}
+  .tcard .ic{font-size:28px;margin-bottom:12px;}
+  .tcard h4{font-family:'Cormorant Garamond',serif;font-size:21px;margin-bottom:8px;}
+  .tcard p{font-size:13px;color:var(--muted);line-height:1.7;}
+  .tcard strong{color:var(--earth);font-weight:500;}
+  .tcard a{color:var(--gold);cursor:pointer;border-bottom:1px solid var(--gold);}
+  .price{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);}
+  .price th{background:var(--dark);color:var(--cream);padding:14px 18px;text-align:left;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;}
+  .price td{padding:15px 18px;font-size:14px;border-bottom:1px solid var(--line);vertical-align:middle;}
+  .price td:first-child{font-weight:700;}
+  .price small{display:block;font-size:11px;color:var(--muted);font-weight:400;}
+  .bbtn{background:transparent;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:7px 14px;font:700 11px 'DM Sans',sans-serif;letter-spacing:.07em;text-transform:uppercase;cursor:pointer;white-space:nowrap;}
+  .bbtn:hover{background:var(--gold);color:var(--dark);}
+
+  /* modal */
+  .overlay{position:fixed;inset:0;background:rgba(28,23,18,.65);display:none;align-items:center;justify-content:center;z-index:300;padding:20px;}
+  .overlay.open{display:flex;}
+  .modal{background:var(--warm);max-width:520px;width:100%;max-height:85vh;overflow-y:auto;padding:38px 34px;position:relative;border-top:3px solid var(--gold);border-radius:16px;}
+  .modal .x{position:absolute;top:10px;right:16px;background:none;border:none;font-size:28px;cursor:pointer;color:var(--muted);}
+  .modal h3{font-family:'Cormorant Garamond',serif;font-size:30px;margin-bottom:16px;}
+  .modal .org{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--earth);margin-bottom:6px;}
+  .modal ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
+  .modal li{font-size:14px;color:var(--muted);line-height:1.6;display:flex;gap:10px;}
+  .modal li::before{content:'✓';color:var(--earth);font-weight:700;} 
+
+  /* footer */
+  footer{background:var(--dark);color:rgba(247,242,232,.6);padding:64px 60px 28px;border-top:1px solid rgba(247,242,232,.12);}
+  .f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px;margin-bottom:40px;}
+  .f-grid .brand{color:var(--cream);}
+  .f-grid p{font-size:13px;line-height:1.8;margin-top:14px;}
+  .f-grid h5{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cream);margin-bottom:16px;}
+  .f-grid ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
+  .f-grid a{font-size:13px;color:rgba(247,242,232,.6);text-decoration:none;cursor:pointer;}
+  .f-grid a:hover{color:var(--gold-l);}
+  .f-bot{border-top:1px solid rgba(247,242,232,.1);padding-top:22px;font-size:12px;text-align:center;line-height:1.9;}
+  .f-bot a{color:var(--gold-l);text-decoration:underline dotted;text-underline-offset:4px;}
+
+  /* floats */
+  .wa{position:fixed;bottom:26px;right:26px;z-index:200;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;text-decoration:none;box-shadow:0 4px 20px rgba(37,211,102,.4);transition:transform .2s;}
+  .wa:hover{transform:scale(1.08);}
+
+  /* motion */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s;}
+  .reveal.in-view{opacity:1;transform:none;}
+  @media(prefers-reduced-motion:reduce){.track{animation:none;}.reveal{opacity:1;transform:none;}}
+
+  /* mobile */
+  @media(max-width:1280px){
+    nav{padding:12px 20px;}
+    .brand{font-size:17px;}
+    .logo img{height:40px;}
+    .burger{display:block;}
+    .nav-links{display:none;position:fixed;top:66px;left:0;right:0;background:var(--warm);flex-direction:column;gap:18px;padding:22px 24px;border-bottom:1px solid var(--line);}
+    .nav-links.open{display:flex;}
+    .nav-right .btn{padding:10px 14px;font-size:11px;}
+  }
+  @media(max-width:1000px){
+    :root{--pad:64px 22px;}
+    #hero{padding:100px 22px 50px;}
+    .hero-grid,.mk,.ct,.two{grid-template-columns:1fr;gap:40px;}
+    .hero-visual{height:380px;}
+    .stats{grid-template-columns:1fr 1fr;}
+    .grid3,.tgrid{grid-template-columns:1fr;}
+    .steps{grid-template-columns:1fr;}
+    .glance{grid-template-columns:1fr 1fr;}
+    .row2{grid-template-columns:1fr;}
+    .f-grid{grid-template-columns:1fr 1fr;}
+    .o-hero{padding:100px 22px 44px;}
+    .tabs{padding:0 14px;top:66px;}
+    .panel{padding:44px 22px;}
+    footer{padding:48px 22px 24px;}
+    .cmp th,.cmp td{padding:14px 12px;font-size:13px;}
+  }
+  @media(max-width:560px){.f-grid{grid-template-columns:1fr;}.chip1{left:0;}.chip2{left:auto;right:0;top:-4%;}}
+  .nav-back{background:var(--gold);color:var(--dark);border:1.5px solid var(--gold);border-radius:999px;padding:11px 22px;font-size:12px;box-shadow:0 6px 18px rgba(192,128,25,.35);transition:background .2s,color .2s,transform .2s;}
+  .nav-back:hover{background:var(--dark);border-color:var(--dark);color:var(--cream);transform:translateX(-3px);}
+  @media(max-width:560px){.nav-back{padding:9px 14px;font-size:11px;}}
+  @media(max-width:480px){#navCta{display:none;}}
+
+/* ═══════════ MOTION: animations (delete this block to remove them all) ═══════════ */
+  @keyframes rise{from{opacity:0;transform:translateY(28px);}to{opacity:1;transform:none;}}
+  @keyframes slideL{from{opacity:0;transform:translateX(-50px);}to{opacity:1;transform:none;}}
+  @keyframes slideR{from{opacity:0;transform:translateX(50px);}to{opacity:1;transform:none;}}
+  @keyframes pop{from{opacity:0;transform:scale(.6);}to{opacity:1;transform:scale(1);}}
+  @keyframes floaty{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
+  @keyframes fadein{from{opacity:0;}to{opacity:1;}}
+  @keyframes modalin{from{opacity:0;transform:translateY(24px) scale(.96);}to{opacity:1;transform:none;}}
+  @keyframes ring{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55);}100%{box-shadow:0 0 0 22px rgba(37,211,102,0);}}
+
+/* 1. hero */
+  #hero .hero-grid>div:first-child>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) both;}
+  #hero .hero-grid>div:first-child>:nth-child(1){animation-delay:.05s;}
+  #hero .hero-grid>div:first-child>:nth-child(2){animation-delay:.18s;}
+  #hero .hero-grid>div:first-child>:nth-child(3){animation-delay:.32s;}
+  #hero .hero-grid>div:first-child>:nth-child(4){animation-delay:.46s;}
+  #hero .hero-grid>div:first-child>:nth-child(5){animation-delay:.6s;}
+  .hv1{animation:slideL .9s .2s cubic-bezier(.2,.7,.2,1) both;}
+  .hv2{animation:slideR .9s .4s cubic-bezier(.2,.7,.2,1) both;}
+  .chip1{animation:pop .6s 1s both,floaty 5s 1.6s ease-in-out infinite;}
+  .chip2{animation:pop .6s 1.2s both,floaty 6s 1.8s ease-in-out infinite;}
+
+/* 2. scroll reveal: staggered rise */
+  .reveal.in-view{animation:rise .75s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:var(--d,0s);}
+
+/* 3. buttons */
+  .btn-gold{position:relative;overflow:hidden;}
+  .btn-gold::after{content:'';position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);}
+  .btn-gold:hover::after{left:130%;transition:left .7s ease;}
+  .btn:active{transform:scale(.97);}
+
+/* 4. cards */
+  .card,.tcard,.gc{position:relative;}
+  .card::after{content:'';position:absolute;left:32px;right:32px;bottom:0;height:3px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .45s ease;border-radius:3px 3px 0 0;}
+  .card:hover::after{transform:scaleX(1);}
+
+/* 5. process circles */
+  .step.in-view .no{animation:pop .6s calc(var(--d,0s) + .2s) cubic-bezier(.3,1.6,.5,1) backwards;}
+
+/* 6. page and tab changes */
+  #pageMain:not(.hidden),#pageOrders:not(.hidden){animation:fadein .45s ease;}
+  .panel.active{animation:rise .5s ease both;}
+
+/* 7. FAQ */
+  .faq details[open] p{animation:rise .35s ease both;}
+
+/* 8. modal */
+  .overlay.open{animation:fadein .2s ease;}
+  .overlay.open .modal{animation:modalin .3s cubic-bezier(.2,.7,.2,1);}
+
+/* 9. WhatsApp pulse */
+  .wa{animation:ring 2.4s infinite;}
+
+/* 10. progress bar and nav shadow */
+  #progress{position:fixed;top:0;left:0;right:0;height:3px;background:var(--gold);transform:scaleX(0);transform-origin:left;z-index:150;pointer-events:none;}
+  nav{transition:box-shadow .3s;}
+  nav.scrolled{box-shadow:0 8px 28px rgba(28,23,18,.1);}
+
+/* no animation for people who turned motion off on their device */
+  @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;}}
+
+/* ═══════════ EXTRA EFFECTS: menu highlight, timeline, back-to-top, gold shimmer ═══════════ */
+  @keyframes shimmer{from{background-position:200% 0;}to{background-position:-100% 0;}}
+
+/* A. active menu link */
+  .nav-links a{position:relative;padding-bottom:4px;}
+  .nav-links a::after{content:'';position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s ease;}
+  .nav-links a.active{color:var(--dark);}
+  .nav-links a.active::after{transform:scaleX(1);}
+
+/* B. process timeline */
+  .steps{position:relative;}
+  .steps::before{content:'';position:absolute;left:0;right:0;top:-16px;height:3px;border-radius:3px;background:var(--line);}
+  .steps::after{content:'';position:absolute;left:0;top:-16px;height:3px;border-radius:3px;background:var(--gold);width:calc(var(--p,0) * 100%);}
+  .steps .step{transition:opacity .6s,transform .6s,border-color .4s,box-shadow .4s;}
+  .step .no{transition:background .4s,color .4s;}
+  .step.lit{border-color:var(--gold);box-shadow:0 12px 30px rgba(192,128,25,.18);}
+  .step.lit .no{background:var(--gold);color:var(--dark);}
+  @media(max-width:1000px){.steps::before,.steps::after{display:none;}}
+
+/* C. back-to-top button */
+  #toTop{position:fixed;right:30px;bottom:94px;width:46px;height:46px;border-radius:50%;border:none;background:var(--dark);color:var(--gold-l);font-size:20px;line-height:1;cursor:pointer;z-index:190;box-shadow:0 8px 22px rgba(28,23,18,.25);opacity:0;transform:translateY(14px);pointer-events:none;transition:opacity .3s,transform .3s,background .2s;}
+  #toTop.show{opacity:1;transform:none;pointer-events:auto;}
+  #toTop:hover{background:var(--gold);color:var(--dark);}
+
+/* D. gold shimmer on the hero words */
+  #hero h1 em{background:linear-gradient(100deg,var(--gold) 0%,var(--gold-l) 38%,#fff1bd 50%,var(--gold-l) 62%,var(--gold) 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:shimmer 7s linear infinite;}
+
+  /* ═══════════ JOURNEY MAP + BEFORE/AFTER SLIDER ═══════════ */
+#journey{background:var(--cream);}
+.journey-map{max-width:820px;margin:0 auto;}
+.journey-map svg{width:100%;height:auto;display:block;overflow:visible;}
+.journey-map .lane{fill:none;stroke:var(--gold);stroke-width:3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.1s ease;transition-delay:calc(.3s + var(--i) * .22s);}
+.journey-map.in-view .lane{stroke-dashoffset:0;}
+.journey-map .ship{visibility:hidden;}
+.journey-map .ship .hull,.journey-map .ship .br{fill:var(--dark);}
+.journey-map .ship .cn1{fill:var(--gold);}
+.journey-map .ship .cn2{fill:var(--earth);}
+.journey-map .ship .wh{fill:var(--dark);stroke:#fff;stroke-width:1;}
+.journey-map.in-view .ship{visibility:visible;transition:visibility 0s 2.4s;}
+.journey-map .node circle{fill:var(--dark);}
+.journey-map .ico{font-size:22px;text-anchor:middle;}
+.journey-map .lbl{font:700 20px 'DM Sans',sans-serif;fill:var(--dark);text-anchor:middle;}
+.journey-map .sm{font:15px 'DM Sans',sans-serif;fill:var(--muted);text-anchor:middle;}
+.journey-map .dest rect{fill:#fff;stroke:var(--line);stroke-width:1.5;}
+.journey-map .dest text{font:700 20px 'DM Sans',sans-serif;fill:var(--dark);text-anchor:middle;}
+
+#transform{background:var(--warm);}
+.ba{position:relative;max-width:900px;margin:0 auto;aspect-ratio:16/9;border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(28,23,18,.18);background:linear-gradient(135deg,var(--cream),rgba(200,132,26,.2));user-select:none;}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.ba .ba-a{clip-path:inset(0 0 0 var(--pos));}
+.ba-line{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 12px rgba(0,0,0,.35);pointer-events:none;}
+.ba-line span{position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:var(--gold);color:var(--dark);display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.3);}
+.ba-tag{position:absolute;bottom:16px;background:rgba(28,23,18,.72);color:var(--cream);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:8px 14px;border-radius:999px;pointer-events:none;}
+.ba-tag.l{left:16px;}.ba-tag.r{right:16px;}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;}
+@media(max-width:700px){.ba{aspect-ratio:4/3;border-radius:16px;}.journey-map .sm{font-size:16px;}}
+
+/* Markets: map next to documents */
+#markets .journey-map{max-width:none;margin:0;}
+#markets .journey-map .lbl{font-size:22px;}
+#markets .journey-map .sm{font-size:16px;}
+#markets .mk{align-items:stretch;}
+#markets .mk>div{display:flex;flex-direction:column;}
+#markets .mk>div:first-child .journey-map{margin-top:auto;}
+#markets .mk>div:last-child .quote{margin-top:auto;}
+@media(max-width:1000px){#markets .mk>div:last-child .badges{margin-bottom:0!important;}#markets .mk>div:last-child .quote{margin-top:36px;}}
 
 
-/* ── COMMON SECTION ── */
-section{padding:var(--section-pad);scroll-margin-top:80px;}
-.section-label{font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--turmeric);margin-bottom:16px;display:flex;align-items:center;gap:10px;}
-.section-label::before{content:'';display:block;width:24px;height:1px;background:var(--turmeric);}
-.section-heading{font-family:'Cormorant Garamond',serif;font-size:clamp(36px,4vw,54px);font-weight:600;line-height:1.1;margin-bottom:16px;}
-.section-heading em{font-style:italic;color:var(--turmeric);}
-.section-sub{font-size:15px;color:var(--text-muted);line-height:1.7;max-width:560px;margin-bottom:56px;}
- 
-/* ── TRUST BAR ── */
-#trust{background:var(--cream);padding:32px 60px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
-.trust-item{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:500;color:var(--earth);}
-.trust-icon{font-size:20px;}
- 
-/* ── PRODUCTS ── */
-#products{background:var(--warm-white);}
-.products-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;}
-.product-card{background:var(--cream);padding:36px 28px;border:1px solid var(--border);position:relative;overflow:hidden;transition:transform 0.3s,box-shadow 0.3s;}
-.product-card:hover{transform:translateY(-4px);box-shadow:0 20px 60px rgba(28,23,18,0.12);}
-.product-card::before{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--turmeric);transform:scaleX(0);transition:transform 0.3s;transform-origin:left;}
-.product-card:hover::before{transform:scaleX(1);}
-.product-name{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;margin-bottom:8px;}
-.product-origin{font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--turmeric);margin-bottom:12px;}
-.product-desc{font-size:13px;color:var(--text-muted);line-height:1.6;margin-bottom:20px;}
-.product-tags{display:flex;flex-wrap:wrap;gap:6px;}
-.tag{font-size:10px;letter-spacing:0.08em;text-transform:uppercase;padding:4px 10px;border:1px solid var(--border);color:var(--earth);}
-.product-img{width:100%;height:320px;object-fit:cover;display:block;margin-bottom:20px;}
-.product-img-placeholder{width:100%;height:200px;background:linear-gradient(135deg,var(--cream) 0%,rgba(200,132,26,0.08) 100%);display:flex;align-items:center;justify-content:center;margin-bottom:20px;font-size:48px;}
+/* ═══════════ LOGO + NAME: VOYAGE MOTION (replaces the SIGN-BOARD block; delete this block to remove) ═══════════ */
+  @keyframes signDrop{0%{opacity:0;transform:translateY(-70px) rotate(-14deg);}55%{opacity:1;transform:translateY(6px) rotate(7deg);}75%{transform:translateY(-2px) rotate(-3deg);}100%{opacity:1;transform:none;}}
+  @keyframes logoLife{0%{transform:perspective(420px) rotateY(0) rotateZ(-3deg);}30%{transform:perspective(420px) rotateY(0) rotateZ(3deg);}60%{transform:perspective(420px) rotateY(0) rotateZ(-3deg);}84%{transform:perspective(420px) rotateY(0) rotateZ(2deg);}100%{transform:perspective(420px) rotateY(360deg) rotateZ(-3deg);}}
+  @keyframes logoGlow{0%,100%{filter:brightness(1) drop-shadow(0 0 0 rgba(232,168,51,0));}40%{filter:brightness(1) drop-shadow(0 0 8px rgba(232,168,51,.55));}78%{filter:brightness(1) drop-shadow(0 0 0 rgba(232,168,51,0));}90%{filter:brightness(1.3) drop-shadow(0 0 15px rgba(232,168,51,.95));}}
+  @keyframes orbit{from{transform:rotate(0deg) translateX(var(--or)) rotate(0deg);}to{transform:rotate(360deg) translateX(var(--or)) rotate(-360deg);}}
+  @keyframes dotIn{from{opacity:0;}to{opacity:1;}}
+  @keyframes flapIn{0%{opacity:0;transform:perspective(320px) rotateX(-90deg);}60%{opacity:1;transform:perspective(320px) rotateX(18deg);}100%{opacity:1;transform:none;}}
+  @keyframes flapWave{0%,90%{transform:none;}95%{transform:perspective(320px) rotateX(-90deg);}100%{transform:none;}}
+  @keyframes letterShine{0%{background-position:100% 0;}25%{background-position:0% 0;}100%{background-position:0% 0;}}
+  @keyframes seaRun{from{background-position:0 100%;}to{background-position:24px 100%;}}
+  @keyframes shipSail{0%{left:-6%;opacity:0;}7%{opacity:1;}90%{opacity:1;}100%{left:calc(100% - 22px);opacity:0;}}
+  @keyframes shipBob{0%,100%{transform:translateY(0) rotate(-2deg);}50%{transform:translateY(-1.5px) rotate(2deg);}}
+  @keyframes planeFly{0%{left:calc(100% - 4px);opacity:0;}5%{opacity:1;}50%{opacity:1;}56%{left:-46px;opacity:0;}100%{left:-46px;opacity:0;}}
 
-/* ── WHY US ── */
-#why{background:var(--dark);color:var(--cream);padding:var(--section-pad);}
-#why .section-label{color:var(--turmeric-light);}
-#why .section-label::before{background:var(--turmeric-light);}
-#why .section-heading{color:var(--cream);}
-#why .section-sub{color:rgba(247,242,232,0.6);}
-.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(247,242,232,0.08);}
-.why-card{padding:44px 36px;background:var(--dark);border:1px solid rgba(247,242,232,0.08);}
-.why-num{font-family:'Cormorant Garamond',serif;font-size:56px;font-weight:700;color:rgba(200,132,26,0.2);line-height:1;margin-bottom:20px;}
-.why-title{font-size:18px;font-weight:500;margin-bottom:12px;color:var(--cream);}
-.why-text{font-size:14px;line-height:1.7;color:rgba(247,242,232,0.55);}
+/* 1. logo: drops in like a hanging sign, sways, flips like a coin every few seconds, glows and flashes */
+  nav .logo{position:relative;--lh:46px;}
+  nav .logo img{transform-origin:50% 0;transition:scale .4s cubic-bezier(.3,1.6,.5,1),rotate .4s cubic-bezier(.3,1.6,.5,1);
+    animation:signDrop 1.2s cubic-bezier(.25,.8,.3,1) backwards,logoLife 12s 1.6s ease-in-out infinite,logoGlow 6s 1.8s ease-in-out infinite;}
+  nav .logo:hover img{scale:1.12;rotate:-8deg;}
+  nav .logo:active img{scale:.92;}
 
-/* ── PROCESS ── */
-#process{background:var(--cream);}
-.process-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative;}
-.process-steps::before{content:'';position:absolute;top:28px;left:10%;right:10%;height:1px;background:var(--border);z-index:0;}
-.process-step{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 16px;position:relative;z-index:1;}
-.step-num{width:56px;height:56px;border-radius:50%;background:var(--warm-white);border:2px solid var(--turmeric);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:700;color:var(--turmeric);margin-bottom:20px;}
-.step-title{font-size:14px;font-weight:500;margin-bottom:8px;}
-.step-text{font-size:12px;color:var(--text-muted);line-height:1.6;}
+/* 2. two gold sparks orbit around the logo */
+  nav .logo::before,nav .logo::after{content:'';position:absolute;left:calc(var(--lh) / 2);top:50%;border-radius:50%;pointer-events:none;
+    background:radial-gradient(circle,#fff6d6 0,var(--gold-l) 55%,rgba(232,168,51,0) 72%);}
+  nav .logo::before{--or:calc(var(--lh) / 2 + 5px);width:7px;height:7px;margin:-3.5px 0 0 -3.5px;box-shadow:0 0 9px 2px rgba(232,168,51,.7);animation:dotIn .5s 1.5s backwards,orbit 5s 1.5s linear infinite;}
+  nav .logo::after{--or:calc(var(--lh) / 2 + 2px);width:5px;height:5px;margin:-2.5px 0 0 -2.5px;box-shadow:0 0 6px 1px rgba(232,168,51,.6);animation:dotIn .5s 1.7s backwards,orbit 8s 1.7s linear infinite reverse;}
 
-/* ── MARKETS ── */
-#markets{background:var(--warm-white);}
-.markets-layout{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;}
-.market-list{display:flex;flex-direction:column;gap:0;}
-.market-item{display:flex;align-items:center;justify-content:space-between;padding:20px 0;border-bottom:1px solid var(--border);}
-.market-name{font-size:16px;font-weight:500;}
-.market-region{font-size:12px;color:var(--text-muted);margin-top:2px;}
-.market-flag{font-size:24px;}
-.market-products-col{padding-top:10px;}
-.market-certifications{margin-top:48px;}
-.cert-title{font-size:13px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;color:var(--text-muted);margin-bottom:20px;}
-.cert-title + .cert-grid + .cert-title{margin-top:32px;}
-.cert-grid{display:flex;flex-wrap:wrap;gap:10px;}
-.cert-badge{border:1px solid var(--border);padding:10px 18px;font-size:12px;font-weight:500;color:var(--earth);letter-spacing:0.04em;}
+/* 3. name: bigger, letters flip in like a departures board, "Origins" has a travelling gold shine */
+  nav .brand{position:relative;font-size:27px;line-height:1.1;padding-bottom:16px;}
+  nav .brand .ch{display:inline-block;transition:translate .3s calc(var(--n) * .025s) ease;animation:flapIn .8s calc(.5s + var(--n) * .055s) cubic-bezier(.25,.9,.3,1.2) backwards,flapWave 9s calc(4s + var(--n) * .06s) ease-in-out infinite;}
+  nav .brand>.ch{color:var(--dark);}
+  nav .brand>span:not(.ch) .ch{background:linear-gradient(100deg,var(--gold) 0%,var(--gold) 38%,#f9d98a 50%,var(--gold) 62%,var(--gold) 100%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+    animation:flapIn .8s calc(.5s + var(--n) * .055s) cubic-bezier(.25,.9,.3,1.2) backwards,flapWave 9s calc(4s + var(--n) * .06s) ease-in-out infinite,letterShine 6s calc(2.2s + var(--n) * .07s) linear infinite;}
+  nav .logo:hover .brand .ch{translate:0 -3px;}
 
+/* 4. under the name: waves, a cargo ship sailing right and an aeroplane flying left, crossing each other */
+  nav .brand{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='6' viewBox='0 0 24 6'%3E%3Cpath d='M0 3Q6 0 12 3T24 3' fill='none' stroke='%23c08019' stroke-opacity='.55' stroke-width='1.3'/%3E%3C/svg%3E") repeat-x 0 100%/24px 6px;animation:seaRun 2.2s linear infinite;}
+  nav .brand::before{content:'';position:absolute;left:0;bottom:3px;width:22px;height:12px;pointer-events:none;opacity:0;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 17'%3E%3Cg transform='translate(30 0) scale(-1 1)'%3E%3Cpath d='M1 10H29L25 16H5Z' fill='%231C1712'/%3E%3Crect x='4' y='3' width='7' height='7' fill='%23c08019'/%3E%3Crect x='12' y='3' width='7' height='7' fill='%236B4E2A'/%3E%3Crect x='21' y='1' width='6' height='9' fill='%231C1712'/%3E%3C/g%3E%3C/svg%3E") no-repeat center/contain;
+    animation:shipSail 10s 2.4s linear infinite,shipBob 1.6s ease-in-out infinite;}
+  nav .brand::after{content:'';position:absolute;left:0;bottom:11px;width:46px;height:9px;pointer-events:none;opacity:0;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 10'%3E%3Cpath d='M1 5.4C2 3.8 4 3.4 7 3.4H19L22 .8H23.6L22.2 3.4H23.4V5.8H7C4 5.8 2 5.8 1 5.4Z' fill='%231C1712'/%3E%3Cpath d='M9.5 4.6 15.5 9.4H17.6L14.6 4.6Z' fill='%23c08019'/%3E%3Cpath d='M9.5 3.6 14.5 .4H16.4L13.6 3.6Z' fill='%23c08019'/%3E%3C/svg%3E") no-repeat 0 center/17px 9px,
+      linear-gradient(90deg,rgba(192,128,25,.6),rgba(192,128,25,0)) no-repeat 17px center/29px 1.5px;
+    animation:planeFly 7s 3.4s linear infinite;}
 
-/* ── CONTACT ── */
-#contact{background:var(--dark);color:var(--cream);padding:var(--section-pad);}
-#contact .section-label{color:var(--turmeric-light);}
-#contact .section-label::before{background:var(--turmeric-light);}
-#contact .section-heading{color:var(--cream);}
-.contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:80px;}
-.contact-info{display:flex;flex-direction:column;gap:32px;margin-top:12px;}
-.contact-item-label{font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(247,242,232,0.4);margin-bottom:6px;}
-.contact-item-val{font-size:16px;font-weight:400;color:var(--cream);}
-.contact-item-val a{color:var(--turmeric-light);text-decoration:none;}
-.contact-form{display:flex;flex-direction:column;gap:16px;}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
-.form-field{display:flex;flex-direction:column;gap:6px;}
-.form-label{font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(247,242,232,0.5);}
-.form-input,.form-select,.form-textarea{background:rgba(247,242,232,0.05);border:1px solid rgba(247,242,232,0.15);color:var(--cream);padding:14px 16px;font-family:'DM Sans',sans-serif;font-size:14px;outline:none;transition:border-color 0.2s;appearance:none;-webkit-appearance:none;}
-.form-input::placeholder,.form-textarea::placeholder{color:rgba(247,242,232,0.3);}
-.form-input:focus,.form-select:focus,.form-textarea:focus{border-color:var(--turmeric);}
-.form-textarea{resize:vertical;min-height:120px;}
-.form-select option{background:var(--dark);}
-.form-submit{background:var(--turmeric);color:#fff;border:none;padding:16px 40px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;transition:background 0.2s;align-self:flex-start;margin-top:8px;}
-.form-submit:hover{background:var(--turmeric-light);}
-#form-success{display:none;padding:16px 20px;background:rgba(74,94,58,0.3);border:1px solid var(--sage);color:var(--cream);font-size:14px;margin-top:8px;}
- 
-/* ── FOOTER (shared) ── */
-footer{background:var(--dark-mid);padding:40px 60px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(247,242,232,0.08);}
-.footer-mid{font-size:12px;color:rgba(247,242,232,0.35);text-align:center;line-height:1.8;}
-.footer-mid a{color:var(--turmeric);text-decoration:none;}
-.footer-right{font-size:12px;color:rgba(247,242,232,0.35);text-align:right;}
+/* 5. name size for tablets and phones (kept smaller where the top bar is tight) */
+  @media(max-width:1460px){nav .brand{font-size:23px;}}
+  @media(max-width:1280px){nav .logo{--lh:40px;}nav .brand{font-size:24px;}}
+  @media(max-width:560px){nav .brand{font-size:21px;padding-bottom:15px;}}
+  @media(max-width:380px){nav .brand{font-size:19px;}}
+  @media(max-width:560px){nav.on-orders .brand{font-size:18px;padding-bottom:14px;}.nav-back .bk{display:none;}}   /* Orders page: room for the Back button */
+  @media(max-width:360px){nav.on-orders{padding-left:14px;padding-right:14px;}nav.on-orders .logo{gap:8px;}nav.on-orders .brand{font-size:16px;padding-bottom:13px;}.nav-back{padding:8px 10px;font-size:10px;}}
 
+/* ═══════════ FOOTER LOGO + NAME MOTION (replaces "6. footer logo" in the VOYAGE block; delete this block to remove) ═══════════ */
+/* starts when the footer scrolls into view (JS adds .live); works on the dark footer for desktop, tablet and phone */
+  footer .logo{position:relative;--lh:38px;display:inline-flex;}
+  footer .logo *,footer .logo::before,footer .logo::after,footer .logo .brand::before,footer .logo .brand::after{animation-play-state:paused;}
+  footer .logo.live *,footer .logo.live::before,footer .logo.live::after,footer .logo.live .brand::before,footer .logo.live .brand::after{animation-play-state:running;}
 
-/* ── ORDERS PAGE ── */
-.orders-page-hero{background:var(--dark);padding:72px 60px 60px;position:relative;overflow:hidden;margin-top:62px;}
-.orders-page-hero::before{content:'';position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C8841A' fill-opacity='0.07'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");}
-.orders-page-hero-inner{position:relative;z-index:1;}
-.orders-page-hero .page-eyebrow{font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--turmeric-light);margin-bottom:20px;display:flex;align-items:center;gap:10px;}
-.orders-page-hero .page-eyebrow::before{content:'';display:block;width:24px;height:1px;background:var(--turmeric-light);}
-.orders-page-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(40px,5vw,64px);font-weight:600;color:var(--cream);line-height:1.05;margin-bottom:16px;}
-.orders-page-hero h1 em{font-style:italic;color:var(--turmeric-light);}
-.orders-page-hero p{font-size:15px;line-height:1.7;color:rgba(247,242,232,0.6);max-width:560px;}
-.hero-badge-pills{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap;}
-.hero-badge-pill{background:rgba(200,132,26,0.15);border:1px solid rgba(200,132,26,0.3);padding:8px 18px;font-size:12px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;color:var(--turmeric-light);}
+/* logo: drops in, sways, flips like a coin, glows (stronger glow so it shows on the dark footer) */
+  footer .logo img{transform-origin:50% 0;transition:scale .4s cubic-bezier(.3,1.6,.5,1),rotate .4s cubic-bezier(.3,1.6,.5,1);
+    animation:signDrop 1.2s cubic-bezier(.25,.8,.3,1) backwards,logoLife 12s 1.6s ease-in-out infinite,logoGlow 6s 1.8s ease-in-out infinite;}
+  footer .logo:hover img{scale:1.12;rotate:-8deg;}
+  footer .logo:active img{scale:.92;}
 
-/* Orders tabs */
-.orders-tabs-bar{background:var(--cream);border-bottom:1px solid var(--border);padding:0 60px;display:flex;position:sticky;top:62px;z-index:90;}
-.otab{padding:18px 28px;font-size:13px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;color:var(--text-muted);background:none;border:none;cursor:pointer;border-bottom:2px solid transparent;transition:color 0.2s,border-color 0.2s;white-space:nowrap;font-family:'DM Sans',sans-serif;}
-.otab.active{color:var(--turmeric);border-bottom-color:var(--turmeric);}
-.otab:hover{color:var(--dark);}
+/* two gold sparks orbit the logo */
+  footer .logo::before,footer .logo::after{content:'';position:absolute;left:calc(var(--lh) / 2);top:calc(var(--lh) / 2);border-radius:50%;pointer-events:none;
+    background:radial-gradient(circle,#fff6d6 0,var(--gold-l) 55%,rgba(232,168,51,0) 72%);}
+  footer .logo::before{--or:calc(var(--lh) / 2 + 5px);width:7px;height:7px;margin:-3.5px 0 0 -3.5px;box-shadow:0 0 9px 2px rgba(232,168,51,.7);animation:dotIn .5s 1.5s backwards,orbit 5s 1.5s linear infinite;}
+  footer .logo::after{--or:calc(var(--lh) / 2 + 2px);width:5px;height:5px;margin:-2.5px 0 0 -2.5px;box-shadow:0 0 6px 1px rgba(232,168,51,.6);animation:dotIn .5s 1.7s backwards,orbit 8s 1.7s linear infinite reverse;}
 
-/* Tab panels */
-.otab-panel{display:none;padding:72px 60px;}
-.otab-panel.active{display:block;}
-#otab-pricing{background:var(--warm-white);}
-#otab-terms{background:var(--warm-white);}
- 
-/* Product table */
-.price-layout{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;}
-.price-table{width:100%;border-collapse:collapse;}
-.price-table thead tr{background:var(--dark);color:var(--cream);}
-.price-table th{padding:14px 18px;text-align:left;font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;}
-.price-table tbody tr{border-bottom:1px solid var(--border);transition:background 0.15s;}
-.price-table tbody tr:hover{background:rgba(200,132,26,0.05);}
-.price-table td{padding:16px 18px;font-size:14px;vertical-align:middle;}
-.price-table td:first-child{font-weight:500;}
-.price-moq{font-size:11px;color:var(--text-muted);margin-top:3px;}
-.disclaimer-note{font-size:11px;color:var(--text-muted);margin-top:14px;line-height:1.6;}
+/* name: bigger, letters flip in, "Origins" has the travelling gold shine (cream and gold on the dark footer) */
+  footer .brand{position:relative;font-size:28px;line-height:1.1;padding-bottom:16px;}
+  footer .brand .ch{display:inline-block;transition:translate .3s calc(var(--n) * .025s) ease;animation:flapIn .8s calc(.5s + var(--n) * .055s) cubic-bezier(.25,.9,.3,1.2) backwards,flapWave 9s calc(4s + var(--n) * .06s) ease-in-out infinite;}
+  footer .brand>.ch{color:var(--cream);}
+  footer .brand>span:not(.ch) .ch{background:linear-gradient(100deg,var(--gold-l) 0%,var(--gold-l) 38%,#fff1c4 50%,var(--gold-l) 62%,var(--gold-l) 100%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+    animation:flapIn .8s calc(.5s + var(--n) * .055s) cubic-bezier(.25,.9,.3,1.2) backwards,flapWave 9s calc(4s + var(--n) * .06s) ease-in-out infinite,letterShine 6s calc(2.2s + var(--n) * .07s) linear infinite;}
+  footer .logo:hover .brand .ch{translate:0 -3px;}
 
-/* Sidebar cards */
-.price-sidebar{display:flex;flex-direction:column;gap:24px;}
-.sidebar-card{background:var(--cream);border:1px solid var(--border);padding:28px;}
-.sidebar-card-title{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;margin-bottom:10px;}
-.sidebar-card p{font-size:13px;color:var(--text-muted);line-height:1.7;}
-.sidebar-list{list-style:none;display:flex;flex-direction:column;gap:8px;margin-top:12px;}
-.sidebar-list li{font-size:13px;color:var(--text-muted);display:flex;align-items:flex-start;gap:8px;}
-.sidebar-list li::before{content:'✓';color:var(--sage);font-weight:700;flex-shrink:0;}
-.incoterm-grid{display:flex;flex-direction:column;gap:10px;margin-top:4px;}
-.incoterm-item{padding:12px 16px;background:var(--warm-white);border:1px solid var(--border);}
-.incoterm-code{font-size:13px;font-weight:600;color:var(--turmeric);margin-bottom:2px;}
-.incoterm-desc{font-size:12px;color:var(--text-muted);}
-.sidebar-cta{background:var(--turmeric);color:#fff;border:none;padding:14px 28px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;transition:background 0.2s;display:block;width:100%;text-align:center;margin-top:16px;}
-.sidebar-cta:hover{background:var(--earth);}
+/* under the name: lighter waves, a cream and gold ship sailing right, a cream aeroplane flying left */
+  footer .brand{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='6' viewBox='0 0 24 6'%3E%3Cpath d='M0 3Q6 0 12 3T24 3' fill='none' stroke='%23E8A833' stroke-opacity='.6' stroke-width='1.3'/%3E%3C/svg%3E") repeat-x 0 100%/24px 6px;animation:seaRun 2.2s linear infinite;}
+  footer .brand::before{content:'';position:absolute;left:0;bottom:3px;width:22px;height:12px;pointer-events:none;opacity:0;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 17'%3E%3Cg transform='translate(30 0) scale(-1 1)'%3E%3Cpath d='M1 10H29L25 16H5Z' fill='%23F7F2E8'/%3E%3Crect x='4' y='3' width='7' height='7' fill='%23E8A833'/%3E%3Crect x='12' y='3' width='7' height='7' fill='%23c08019'/%3E%3Crect x='21' y='1' width='6' height='9' fill='%23F7F2E8'/%3E%3C/g%3E%3C/svg%3E") no-repeat center/contain;
+    animation:shipSail 10s 2.4s linear infinite,shipBob 1.6s ease-in-out infinite;}
+  footer .brand::after{content:'';position:absolute;left:0;bottom:11px;width:46px;height:9px;pointer-events:none;opacity:0;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 10'%3E%3Cpath d='M1 5.4C2 3.8 4 3.4 7 3.4H19L22 .8H23.6L22.2 3.4H23.4V5.8H7C4 5.8 2 5.8 1 5.4Z' fill='%23F7F2E8'/%3E%3Cpath d='M9.5 4.6 15.5 9.4H17.6L14.6 4.6Z' fill='%23E8A833'/%3E%3Cpath d='M9.5 3.6 14.5 .4H16.4L13.6 3.6Z' fill='%23E8A833'/%3E%3C/svg%3E") no-repeat 0 center/17px 9px,
+      linear-gradient(90deg,rgba(232,168,51,.7),rgba(232,168,51,0)) no-repeat 17px center/29px 1.5px;
+    animation:planeFly 7s 3.4s linear infinite;}
 
-/* Quote form inputs */
-.est-input{background:#fff;border:1px solid var(--border);color:var(--dark);padding:13px 16px;font-family:'DM Sans',sans-serif;font-size:14px;outline:none;transition:border-color 0.2s;appearance:none;-webkit-appearance:none;width:100%;}
-.est-input:focus{border-color:var(--turmeric);}
-.est-input option{background:#fff;}
+/* sizes for tablets and phones */
+  @media(max-width:1280px){footer .logo{--lh:38px;}footer .brand{font-size:26px;}}
+  @media(min-width:1001px) and (max-width:1260px){footer .brand{font-size:22px;}}   /* 4-column footer: keep the name inside its column */
+  @media(min-width:1001px) and (max-width:1100px){footer .brand{font-size:19px;}}
+  @media(max-width:560px){footer .brand{font-size:24px;}}
+  @media(max-width:360px){footer .brand{font-size:21px;}}
 
-/* Terms grid */
-.terms-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;}
-.term-card{background:var(--cream);padding:36px 28px;border:1px solid var(--border);}
-.term-icon{font-size:28px;margin-bottom:16px;}
-.term-title{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;margin-bottom:10px;}
-.term-body{font-size:13px;color:var(--text-muted);line-height:1.7;}
-.term-body strong{color:var(--earth);font-weight:500;}
-.term-body a,.guide-v a{color:var(--turmeric);text-decoration:none;border-bottom:1px solid var(--turmeric);cursor:pointer;}
+/* ═══════════ SMALL PHONES (delete this block to remove) ═══════════ */
+  .nav-cta-li{display:none;}
+  @media(max-width:480px){
+    #navCta{display:none;}
+    .nav-cta-li{display:block;}
+    .nav-cta-li a{display:block;text-align:center;background:var(--gold);color:var(--dark)!important;border-radius:999px;padding:13px 18px;font-weight:700;}
+    .nav-cta-li a::after{display:none;}
+    .cmp{table-layout:fixed;}
+    .cmp th,.cmp td{padding:12px 8px;font-size:12.5px;overflow-wrap:anywhere;}
+  }
 
-/* ── BENEFITS BUTTON + MODAL ── */
-.benefit-btn{background:transparent;border:1px solid var(--turmeric);color:var(--turmeric);padding:8px 16px;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;transition:background 0.2s,color 0.2s;white-space:nowrap;}
-.benefit-btn:hover{background:var(--turmeric);color:#fff;}
-.benefit-overlay{position:fixed;inset:0;background:rgba(28,23,18,0.65);display:none;align-items:center;justify-content:center;z-index:300;padding:20px;}
-.benefit-overlay.open{display:flex;}
-.benefit-modal{background:var(--warm-white);max-width:520px;width:100%;max-height:85vh;overflow-y:auto;padding:40px 36px;position:relative;border-top:3px solid var(--turmeric);}
-.benefit-close{position:absolute;top:12px;right:16px;background:none;border:none;font-size:28px;cursor:pointer;color:var(--text-muted);line-height:1;}
-.benefit-close:hover{color:var(--turmeric);}
-.benefit-eyebrow{font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--turmeric);margin-bottom:8px;}
-.benefit-title{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:600;margin-bottom:18px;}
-.benefit-list{list-style:none;display:flex;flex-direction:column;gap:10px;}
-.benefit-list li{font-size:14px;color:var(--text-muted);line-height:1.6;display:flex;gap:10px;}
-.benefit-list li::before{content:'✓';color:var(--sage);font-weight:700;flex-shrink:0;}
-.benefit-note{font-size:11px;color:var(--text-muted);margin-top:18px;line-height:1.6;}
- 
-/* ── IMPORTER'S GUIDE ── */
-.guide-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin-bottom:56px;}
-.guide-card{background:var(--warm-white);border:1px solid var(--border);padding:24px 22px;}
-.guide-k{font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--turmeric);margin-bottom:8px;font-weight:500;}
-.guide-v{font-size:14px;color:var(--dark);line-height:1.55;}
-.guide-h{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:600;margin:48px 0 20px;}
-.guide-table-wrap{overflow-x:auto;}
-.guide-table{width:100%;border-collapse:collapse;background:var(--warm-white);}
-.guide-table thead tr{background:var(--dark);color:var(--cream);}
-.guide-table th{padding:14px 18px;text-align:left;font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;}
-.guide-table td{padding:14px 18px;font-size:14px;border-bottom:1px solid var(--border);color:var(--text-muted);}
-.guide-table td:first-child{font-weight:500;color:var(--dark);}
-.guide-docs{display:flex;flex-wrap:wrap;gap:10px;}
-@media(max-width:900px){
-  .guide-grid{grid-template-columns:1fr 1fr;}
-}
+/* ═══════════ PAGE EFFECTS: glow, parallax, tilt, magnetic buttons (delete this block to remove) ═══════════ */
+  @keyframes orbA{from{transform:translate(0,0) scale(1);}to{transform:translate(60px,40px) scale(1.25);}}
+  @keyframes orbB{from{transform:translate(0,0) scale(1.1);}to{transform:translate(-50px,-30px) scale(.9);}}
+  @keyframes imgWipe{from{clip-path:inset(0 100% 0 0);filter:brightness(1.35);}to{clip-path:inset(0 0 0 0);filter:none;}}
+  @keyframes hint{0%{box-shadow:0 0 0 0 rgba(192,128,25,.65);}100%{box-shadow:0 0 0 22px rgba(192,128,25,0);}}
+  @keyframes waShake{0%,88%,100%{rotate:0deg;}91%{rotate:-14deg;}94%{rotate:12deg;}97%{rotate:-8deg;}}
 
-/* ── FIXED BUTTONS ── */
-.quote-float{position:fixed;right:0;top:50%;transform:translateY(-50%) rotate(90deg);transform-origin:right center;background:var(--turmeric);color:#fff;padding:12px 24px;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none;z-index:150;border-radius:0 0 6px 6px;box-shadow:-3px 0 20px rgba(200,132,26,0.3);transition:background 0.2s,padding 0.2s;white-space:nowrap;border:none;cursor:pointer;}
-.quote-float:hover{background:var(--earth);padding:14px 28px;}
-.wa-float{position:fixed;bottom:32px;right:32px;z-index:200;background:#25D366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;text-decoration:none;box-shadow:0 4px 20px rgba(37,211,102,0.4);transition:transform 0.2s;}
-.wa-float:hover{transform:scale(1.08);}
- 
-/* ── ANIMATIONS ── */
-@keyframes fadeUp{from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);}}
-.animate{animation:fadeUp 0.7s ease forwards;}
-.delay1{animation-delay:0.15s;opacity:0;}
-.delay2{animation-delay:0.3s;opacity:0;}
-.delay3{animation-delay:0.45s;opacity:0;}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity 0.6s,transform 0.6s;}
-.reveal.visible{opacity:1;transform:none;}
+/* 1. hero: two soft gold glows drifting behind the text */
+  #hero{position:relative;overflow-x:clip;}
+  #hero::before,#hero::after{content:'';position:absolute;border-radius:50%;pointer-events:none;filter:blur(40px);}
+  #hero::before{width:420px;height:420px;left:-120px;top:80px;background:radial-gradient(circle,rgba(232,168,51,.22),transparent 70%);animation:orbA 14s ease-in-out infinite alternate;}
+  #hero::after{width:360px;height:360px;right:-80px;bottom:-60px;background:radial-gradient(circle,rgba(192,128,25,.18),transparent 70%);animation:orbB 16s ease-in-out infinite alternate;}
+  #hero .hero-grid{position:relative;z-index:1;}
 
-/* ── MOBILE ── */
-@media(max-width:900px){
-  nav{padding:12px 20px;gap:10px;}
-  .brand-text{font-size:17px;}
-  .nav-logo .brand-logo-img{height:40px;}
-  .nav-links{display:none;}
-  .nav-cta{padding:9px 14px;font-size:11px;margin-left:auto;}
-  .mob-toggle{display:block;}
-  #hero{grid-template-columns:1fr;min-height:auto;padding-top:70px;}
-  .hero-left{padding:60px 24px 40px;}
-  .hero-right{min-height:280px;}
-  .hero-origin-strip{position:static;padding:14px 0;}
-  section{padding:64px 24px;}
-  #trust{flex-direction:column;align-items:flex-start;gap:16px;padding:24px;}
-  .products-grid{grid-template-columns:1fr;}
-  .why-grid{grid-template-columns:1fr;}
-  .process-steps{grid-template-columns:1fr 1fr;gap:24px;}
-  .process-steps::before{display:none;}
-  .markets-layout,.contact-layout{grid-template-columns:1fr;gap:48px;}
-  .form-row{grid-template-columns:1fr;}
-  footer{flex-direction:column;gap:16px;text-align:center;padding:32px 24px;}
-  .footer-right{text-align:center;}
-  .orders-page-hero{padding:52px 24px 44px;}
-  .orders-tabs-bar{padding:0 20px;overflow-x:auto;}
-  .otab-panel{padding:52px 24px;}
-  .price-layout{grid-template-columns:1fr;}
-  .terms-grid{grid-template-columns:1fr;}
-}
+/* 2. hero photos drift gently as you scroll (value set by JS) */
+  .hv1{translate:0 calc(var(--py,0) * -26px);}
+  .hv2{translate:0 calc(var(--py,0) * 34px);}
+  .chip{translate:0 calc(var(--py,0) * -14px);}
+
+/* 3. section headings: eyebrow line grows, highlight sweeps under the gold words */
+  .eyebrow::before{width:0;transition:width .8s .15s ease;}
+  .eyebrow.in-view::before{width:24px;}
+  .title em{background:linear-gradient(transparent 68%,rgba(232,168,51,.32) 0) no-repeat 0 0/0% 100%;transition:background-size .9s .5s ease;}
+  .title.in-view em{background-size:100% 100%;}
+
+/* 4. product photos wipe in when the card appears */
+  .pcard.in-view .pimg img{animation:imgWipe 1s .25s cubic-bezier(.2,.7,.2,1) backwards;}
+
+/* 5. cards: gold spotlight follows the mouse, 3D tilt (JS), trust badges lift */
+  .card,.pcard,.stat{position:relative;}
+  .card::before,.pcard::before{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),rgba(232,168,51,.16),transparent 65%);z-index:2;}
+  .card:hover::before,.pcard:hover::before{opacity:1;}
+  .card.tilting,.pcard.tilting{transition:box-shadow .3s;}
+  .stat{transition:transform .3s,border-color .3s,box-shadow .3s;}
+  .stat:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 16px 36px rgba(192,128,25,.16);}
+  .trust span{transition:translate .25s,border-color .25s,background .25s;}
+  .trust span:hover{translate:0 -4px;border-color:var(--gold);background:var(--cream);}
+
+/* 6. before/after slider: pulsing handle until the visitor drags it */
+  .ba:not(.used) .ba-line span{animation:hint 1.8s ease-out infinite;}
+
+/* 7. WhatsApp button gives a little shake every few seconds */
+  .wa{animation:ring 2.4s infinite,waShake 7s 4s infinite;}
+
+/* ═══════════ PHONE POLISH (delete this block to remove) ═══════════ */
+  @media(max-width:700px){
+    /* map: bigger labels so they can be read on a phone */
+    #markets .journey-map .lbl{font-size:32px;}
+    #markets .journey-map .sm{font-size:22px;}
+    #markets .journey-map .ico{font-size:30px;}
+    #markets .journey-map .dest text{font-size:23px;}
+    #markets .journey-map .dest rect{stroke-width:2.5;}
+    #markets .journey-map .lane{stroke-width:4.5;}
+  }
+  @media(max-width:560px){
+    /* compare table: smaller headings so words don't split */
+    .cmp th{font-size:10px;letter-spacing:.04em;overflow-wrap:normal;word-break:normal;padding:12px 6px;}
+    .cmp td{font-size:12px;padding:12px 6px;}
+    .cmp th:first-child,.cmp td:first-child{width:28%;font-size:11.5px;}
+    /* floating buttons: smaller and tucked into the corner */
+    .wa{right:14px;bottom:16px;width:50px;height:50px;font-size:23px;}
+    #toTop{right:19px;bottom:76px;width:40px;height:40px;font-size:18px;}
+    /* keep the last lines of the page clear of the floating buttons */
+    footer{padding-bottom:90px;}
+  }
+
+  /* ═══════════ MENU LINKS MOTION (delete this block to remove) ═══════════ */
+  @keyframes linkDrop{from{opacity:0;transform:translateY(-14px);}to{opacity:1;transform:none;}}
+  @keyframes linkSlide{from{opacity:0;transform:translateX(-18px);}to{opacity:1;transform:none;}}
+  @keyframes lineFlow{from{background-position:0 0;}to{background-position:200% 0;}}
+
+/* 1. each link gets a soft gold pill on hover and lifts slightly */
+  .nav-links a{isolation:isolate;transition:color .25s,translate .25s;}
+  .nav-links a::before{content:'';position:absolute;inset:-7px -11px;border-radius:999px;background:rgba(232,168,51,.16);z-index:-1;opacity:0;transform:scale(.6);transition:opacity .25s,transform .3s cubic-bezier(.3,1.5,.5,1);}
+  .nav-links a:hover::before{opacity:1;transform:scale(1);}
+  .nav-links a:hover{translate:0 -2px;}
+
+/* 2. underline grows from the left on hover and leaves to the right */
+  .nav-links a::after{transform-origin:right;}
+  .nav-links a:hover::after,.nav-links a.active::after{transform-origin:left;transform:scaleX(1);}
+
+/* 3. the link of the section you are reading: flowing gold underline */
+  .nav-links a.active::after{background:linear-gradient(90deg,var(--gold),var(--gold-l),#f6cd78,var(--gold-l),var(--gold));background-size:200% 100%;animation:lineFlow 2.4s linear infinite;}
+  .nav-links a.active::before{opacity:1;transform:scale(1);background:rgba(232,168,51,.10);}
+
+/* 4. desktop: links drop in one after another when the page loads */
+  @media(min-width:1281px){
+    .nav-links li{animation:linkDrop .6s calc(.9s + var(--i,0) * .07s) cubic-bezier(.2,.8,.3,1) backwards;}
+  }
+
+/* 5. phone menu: links slide in one by one every time the menu opens */
+  @media(max-width:1280px){
+    .nav-links.open li{animation:linkSlide .4s calc(var(--i,0) * .045s) cubic-bezier(.2,.8,.3,1) backwards;}
+    .burger{transition:scale .35s cubic-bezier(.3,1.5,.5,1),color .2s;}
+    .burger[aria-expanded="true"]{scale:1.15;color:var(--gold);}
+    .nav-links li:not(.nav-cta-li) a{display:inline-block;}
+  }
+
+/* ═══════════ AUDIT FIXES: nav fit, phone menu scroll, autofill, contrast, small screens (delete this block to remove) ═══════════ */
+  :root{--gold-t:#8A5A0A;}   /* darker gold for SMALL gold text, so it is readable on cream and white */
+
+/* 1. small gold text: darker gold (the big gold headings stay as they are) */
+  .eyebrow,.ptag,.tab.active,.bbtn,.gc a,.tcard a,.promo b{color:var(--gold-t);}
+  .bbtn{border-color:var(--gold-t);}
+  .bbtn:hover{background:var(--gold);border-color:var(--gold);color:var(--dark);}
+  .gc a,.tcard a{border-bottom-color:var(--gold-t);}
+  .in::placeholder{color:rgba(247,242,232,.5);}
+
+/* 2. top bar: stop it overflowing between 1281px and 1400px wide */
+  @media(min-width:1281px) and (max-width:1400px){
+    nav{padding:14px 28px;}
+    .nav-links{gap:12px;}
+    .nav-links a{letter-spacing:.04em;font-size:12px;}
+    .nav-right .btn{padding:12px 18px;}
+  }
+
+/* 3. phone menu: scrolls when the screen is short (landscape phones) */
+  @media(max-width:1280px){
+    .nav-links{max-height:calc(100vh - 66px);max-height:calc(100dvh - 66px);overflow-y:auto;overscroll-behavior:contain;}
+  }
+
+/* 4. Chrome / Safari autofill no longer turns the form fields unreadable */
+  .in:-webkit-autofill,.in:-webkit-autofill:focus{-webkit-text-fill-color:var(--cream);caret-color:var(--cream);box-shadow:0 0 0 1000px #2b241c inset;transition:background-color 9999s;}
+  .est .in:-webkit-autofill,.est .in:-webkit-autofill:focus{-webkit-text-fill-color:var(--dark);caret-color:var(--dark);box-shadow:0 0 0 1000px #fff inset;}
+
+/* 5. very small phones: the Back button fits on the Orders page */
+  @media(max-width:340px){.nav-back{padding:8px 10px;font-size:10px;letter-spacing:.03em;}}
+
 </style>
-</head>
-<body>
+  </head>
+  <body>
 
-<!-- ═══════════════════════════════════════════
-     SHARED NAV
-═══════════════════════════════════════════ -->
-<nav id="main-nav">
-  <div class="nav-logo" onclick="showPage('main')"><img src="Primary Logo.png" alt="Lucky Aura Origins logo" class="brand-logo-img"/><span class="brand-text">Lucky Aura <span>Origins</span></span></div>
-  <!-- Main site nav links -->
-  <ul class="nav-links" id="nav-main-links">
-    <li><a href="#products" onclick="navTo(event,'products')">Products</a></li>
-    <li><a href="#why" onclick="navTo(event,'why')">Why Us</a></li>
-    <li><a href="#process" onclick="navTo(event,'process')">Process</a></li>
-    <li><a href="#guide" onclick="navTo(event,'guide')">Importer's Guide</a></li>
-    <li><a href="#markets" onclick="navTo(event,'markets')">Markets</a></li>
-    <li><a href="#orders" onclick="event.preventDefault();closeMobNav();showPage('orders','pricing')">Orders</a></li>
-    <li><a href="#contact" onclick="navTo(event,'contact')">Contact</a></li>
-  </ul>
-  <!-- Orders page back link (hidden by default) -->
-  <button class="nav-back" id="nav-back-btn" onclick="showPage('main')">Back to Main Site</button>
-  <button class="nav-cta" onclick="closeMobNav();showPage('orders','pricing')">Request a Quote</button>
-  <button class="mob-toggle" id="mob-toggle" onclick="toggleMobNav()" aria-label="Open menu" aria-expanded="false" aria-controls="nav-main-links">☰</button>
-</nav>
- 
-<!-- ═══════════════════════════════════════════
-     PAGE: MAIN SITE
-═══════════════════════════════════════════ -->
-<div id="page-main">
- 
-
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-left">
-    <div class="hero-eyebrow animate">From South India's Farms</div>
-    <h1 class="hero-heading animate delay1">
-      <em>Premium</em> Turmeric &<br>
-      <em>Pure</em> Moringa<br>
-      World-Ready!
-    </h1>
-    <p class="hero-sub animate delay2">
-      Premium turmeric and pure moringa, sourced directly from South India's farms.
-      Lucky Aura Origins brings you carefully selected natural products from the region's most trusted farming areas, delivered to markets around the world.
-    </p>
-    <div class="hero-actions animate delay3">
-      <button class="btn-primary" onclick="showPage('orders','pricing')">Request a Quote</button>
-      <a href="#products" class="btn-outline" onclick="navTo(event,'products')">View Products</a>
+  <!-- ═════════ NAV ═════════ -->
+  <nav>
+    <a class="logo" onclick="showPage('main')"><img src="Primary Logo.png" alt="Lucky Aura Origins logo"/><span class="brand">Lucky Aura <span>Origins</span><sup class="tm">™</sup></span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a onclick="navTo('why')">Why Us</a></li>
+      <li><a onclick="navTo('products')">Products</a></li>
+      <li><a onclick="navTo('process')">Process</a></li>
+      <li><a onclick="navTo('guide')">Importer's Guide</a></li>
+      <li><a onclick="navTo('markets')">Markets</a></li>
+      <li><a onclick="showPage('orders','pricing')">Orders</a></li>
+      <li><a onclick="showPage('orders','retail')">Retail (India)</a></li>
+      <li><a onclick="navTo('faq')">FAQ</a></li>
+      <li><a onclick="navTo('contact')">Contact</a></li>
+      <li class="nav-cta-li"><a onclick="showPage('orders','pricing')">Request a Quote</a></li>
+    </ul>
+    <div class="nav-right">
+            <button class="nav-back" id="navBack" onclick="showPage('main')">← Back<span class="bk"> to Main Site</span></button>
+            <button class="btn btn-gold" id="navCta" onclick="showPage('orders','pricing')">Request a Quote</button>
+      <button class="burger" id="burger" onclick="toggleNav()" aria-label="Open menu" aria-expanded="false">☰</button>
     </div>
-  </div>
- <div class="hero-right">
-    <div class="hero-pattern"></div>
-    <div class="hero-visual">
-      <div class="hero-badge-group">
-        <div class="hero-badge reveal"><div class="hero-badge-num">2</div><div class="hero-badge-label">Flagship Export Products</div></div>
-        <div class="hero-badge reveal"><div class="hero-badge-num">100%</div><div class="hero-badge-label">Traceable Farm Origins</div></div>
-        <div class="hero-badge reveal"><div class="hero-badge-num">FOB</div><div class="hero-badge-label">Chennai · Pondicherry</div></div>
-      </div>
-    </div>
-  </div>
-  <div class="hero-origin-strip">
-  <div class="marquee-track">
-    <div class="origin-dot">Erode Turmeric</div>
-    <div class="origin-dot">High Curcumin 3–5%</div>
-    <div class="origin-dot">South Indian Moringa</div>
-    <div class="origin-dot">Food Grade</div>
-    <div class="origin-dot">Private Label Available</div>
-    <div class="origin-dot">Erode Turmeric</div>
-    <div class="origin-dot">High Curcumin 3–5%</div>
-    <div class="origin-dot">South Indian Moringa</div>
-    <div class="origin-dot">Food Grade</div>
-    <div class="origin-dot">Private Label Available</div>
-  </div>
-</div>
-</section>
+  </nav>
 
-<!-- TRUST BAR -->
-<div id="trust">
-  <div class="trust-item"><span class="trust-icon">🏛️</span> IEC Registered Exporter</div>
-  <div class="trust-item"><span class="trust-icon">✅</span> FSSAI Compliant</div>
-  <div class="trust-item"><span class="trust-icon">🌿</span> APEDA Registered</div>
-  <div class="trust-item"><span class="trust-icon">🔬</span> NABL Lab Tested</div>
-  <div class="trust-item"><span class="trust-icon">📦</span> FOB · CIF · DAP</div>
-  <div class="trust-item"><span class="trust-icon">🛡️</span> LUT / GST Zero-rated</div>
-</div>
+  <!-- ═════════ MAIN PAGE ═════════ -->
+  <div id="pageMain">
 
-
-<!-- PRODUCTS -->
-<section id="products">
-  <div class="section-label">Our Products</div>
-  <h2 class="section-heading">Farm-to-Export <em>Product Catalogue</em></h2>
-  <p class="section-sub">Sourced from trusted farms across South India and packed for global markets. Every shipment is backed by a batch-specific Certificate of Analysis.</p>
-  <div class="products-grid">
-    <div class="product-card reveal">
-      <img src="Turmeric.jpg" alt="Erode Turmeric" class="product-img"
-     onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
-<div class="product-img-placeholder" style="display:none">🌿</div>
-      <div class="product-origin">Erode, Tamil Nadu</div>
-      <div class="product-name">Turmeric</div>
-      <p class="product-desc">Erode turmeric in whole finger, polished finger and powder forms. Curcumin content per lab report (3–5%). Suited to food manufacturers, spice blenders and nutraceutical brands. Organic available on request (subject to certification).</p>
-      <div class="product-tags">
-        <span class="tag">COA WITH EVERY BATCH</span>
-        <span class="tag">ORGANIC ON REQUEST</span>
-        <span class="tag">EXPORT DOCUMENTATION</span>
-      </div>
-    </div>
-    <div class="product-card reveal">
-      <img src="Moringa.jpg" alt="South Indian Moringa" class="product-img"
-     onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
-<div class="product-img-placeholder" style="display:none">🌱</div>
-      <div class="product-origin">South Tamil Nadu</div>
-      <div class="product-name">Moringa</div>
-      <p class="product-desc">Drumstick leaf powder, pods and seeds. Rich in iron, vitamin C and protein. Growing export demand in Europe and GCC markets. Halal documentation available, with testing to EU MRL requirements.</p>
-      <div class="product-tags">
-        <span class="tag">FOOD GRADE</span>
-        <span class="tag">HALAL DOCUMENTATION</span>
-        <span class="tag">LAB REPORTS ON REQUEST</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- WHY US -->
-<section id="why">
-  <div class="section-label">Why Lucky Aura Origins</div>
-  <h2 class="section-heading">Built for <em>Serious</em> Buyers</h2>
-  <p class="section-sub">We're not middlemen. We are hands-on partners who handle sourcing, compliance, documentation and logistics, so you get clean, consistent supply.</p>
-  <div class="why-grid">
-    <div class="why-card reveal"><div class="why-num">01</div><div class="why-title">Traceable Farm Origins</div><p class="why-text">Every product is sourced from identified farms and cooperatives across South India. We provide origin certificates, farm location maps and harvest batch records on request.</p></div>
-    <div class="why-card reveal"><div class="why-num">02</div><div class="why-title">Full Compliance Handling</div><p class="why-text">We manage the export paperwork end to end, from phytosanitary and origin certificates to lab COAs, Every document is prepared to meet your import requirements and support smooth customs clearance at your destination</p></div>
-    <div class="why-card reveal"><div class="why-num">03</div><div class="why-title">Flexible Orders</div><p class="why-text">New to Indian imports? We offer trial shipments and sample packs, and we ship from the ports of Chennai and Pondicherry. Minimum order quantity is confirmed in your quote.</p></div>
-    <div class="why-card reveal"><div class="why-num">04</div><div class="why-title">Lab-Tested Every Batch</div><p class="why-text">All products are tested at NABL-accredited labs for pesticide residues, aflatoxins, moisture and heavy metals before shipment. The COA is shared with every order.</p></div>
-    <div class="why-card reveal"><div class="why-num">05</div><div class="why-title">Export-Ready Packaging</div><p class="why-text">Private label, bulk and retail-ready packs are available. We handle moisture-proof packaging, vacuum sealing and carton markings to meet destination-market specifications.</p></div>
-    <div class="why-card reveal"><div class="why-num">06</div><div class="why-title">Responsive Communication</div><p class="why-text">Direct contact with the founders, Rajesh Kanna and Divia. No call centres, no delays. WhatsApp, email or video call, we move at your pace.</p></div>
-  </div>
-</section>
-
-<!-- PROCESS -->
-<section id="process">
-  <div class="section-label">How It Works</div>
-  <h2 class="section-heading">From Inquiry to <em>Delivery</em></h2>
-  <p class="section-sub">A streamlined 5-step process designed to make your first import from India, and every one after it, smooth and well documented.</p>
-  <div class="process-steps">
-    <div class="process-step reveal"><div class="step-num">1</div><div class="step-title">Send Inquiry</div><p class="step-text">Tell us your product, quantity, destination and quality specs via our contact form or WhatsApp.</p></div>
-    <div class="process-step reveal"><div class="step-num">2</div><div class="step-title">Sample Dispatch</div><p class="step-text">We ship lab-tested samples with COA and origin details. Evaluate before you commit.</p></div>
-    <div class="process-step reveal"><div class="step-num">3</div><div class="step-title">Quote & Agreement</div><p class="step-text">Receive a detailed FOB, CIF or DAP quote with delivery timeline and payment terms.</p></div>
-    <div class="process-step reveal"><div class="step-num">4</div><div class="step-title">Production & Docs</div><p class="step-text">Your order is packed, the final lab test is completed and all export documents are prepared.</p></div>
-    <div class="process-step reveal"><div class="step-num">5</div><div class="step-title">Shipment & Tracking</div><p class="step-text">Cargo is loaded at port and the B/L is shared. We stay in touch until your goods clear customs at the destination.</p></div>
-  </div>
-</section>
-
-<!-- IMPORTER'S GUIDE -->
-<section id="guide" style="background:var(--cream);">
-  <div class="section-label">Importer's Guide</div>
-  <h2 class="section-heading">Everything You Need to <em>Import with Confidence</em></h2>
-  <p class="section-sub">A quick, plain-language summary of how buying from Lucky Aura Origins works, so you can compare us with other suppliers.</p>
- 
-  <!-- At a glance -->
-  <div class="guide-grid">
-    <div class="guide-card reveal"><div class="guide-k">Products</div><div class="guide-v">Turmeric (fingers, powder) and Moringa (leaf powder, seeds)</div></div>
-    <div class="guide-card reveal"><div class="guide-k">Origin</div><div class="guide-v">Erode and South Tamil Nadu, India</div></div>
-    <div class="guide-card reveal"><div class="guide-k">Standard Packing</div><div class="guide-v">25 kg food-grade PP/HDPE bags in cartons. Private label and retail packs available</div></div>
-    <div class="guide-card reveal"><div class="guide-k">Loading Ports</div><div class="guide-v">Chennai and Pondicherry</div></div>
-    <div class="guide-card reveal"><div class="guide-k">Shipping Terms</div><div class="guide-v">FOB, CIF and DAP, depending on your requirement</div></div>
-    <div class="guide-card reveal"><div class="guide-k">Payment Terms</div><div class="guide-v">Terms for new and repeat buyers are listed under <a onclick="showPage('orders','terms')">Payment &amp; Terms</a></div></div>
-    <div class="guide-card reveal"><div class="guide-k">Samples</div><div class="guide-v">Available on request, with COA</div></div>
-    <div class="guide-card reveal"><div class="guide-k">Quote Turnaround</div><div class="guide-v">Within 24 hours of your inquiry</div></div>
-  </div>
-
-  <!-- Specs table -->
-  <h3 class="guide-h">Product Snapshot</h3>
-  <div class="guide-table-wrap">
-    <table class="guide-table">
-      <thead><tr><th>Product</th><th>Form</th><th>Key Specification</th><th>Common Uses</th></tr></thead>
-      <tbody>
-        <tr><td>Turmeric Fingers</td><td>Whole, polished</td><td>Curcumin as per batch lab report</td><td>Grinding, extraction, spice and herbal industry</td></tr>
-        <tr><td>Turmeric Powder</td><td>Fine powder</td><td>Curcumin 3–5% (per lab report)</td><td>Spice blends, sauces, supplements, beverages</td></tr>
-        <tr><td>Moringa Powder</td><td>Dried leaf powder</td><td>Moisture, residues and microbial results per COA</td><td>Smoothies, tea, capsules, bakery, fortified foods</td></tr>
-        <tr><td>Moringa Seeds</td><td>Dried and cleaned</td><td>Purity and moisture per lab report</td><td>Oil extraction, cosmetics, sowing</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="disclaimer-note">Typical values only. The exact specification of each lot is confirmed on its Certificate of Analysis (COA) before shipment.</p>
-
-  <!-- Documents -->
-  <h3 class="guide-h">Documents You Receive With Every Shipment</h3>
-  <div class="guide-docs">
-    <span class="cert-badge">Commercial Invoice</span>
-    <span class="cert-badge">Packing List</span>
-    <span class="cert-badge">Bill of Lading</span>
-    <span class="cert-badge">Certificate of Origin</span>
-    <span class="cert-badge">Phytosanitary Certificate</span>
-    <span class="cert-badge">NABL Lab COA</span>
-    <span class="cert-badge">FSSAI Certificate</span>
-    <span class="cert-badge">Destination-specific certificates</span>
-  </div>
- 
-</section>
-
-<!-- MARKETS -->
-<section id="markets">
-  <div class="markets-layout">
-    <div>
-      <div class="section-label">Export Markets</div>
-      <h2 class="section-heading">Where We <em>Ship</em></h2>
-      <p class="section-sub">Exporting premium turmeric and moringa from India to buyers in the US, Europe, the Middle East, the UK and Southeast Asia. Don't see your country? Contact us.</p>
-      <div class="market-list">
-        <div class="market-item reveal"><div><div class="market-name">United States</div><div class="market-region">Documentation per US import requirements · Lab reports on request</div></div><div class="market-flag">🇺🇸</div></div>
-        <div class="market-item reveal"><div><div class="market-name">European Union</div><div class="market-region">EU-standard quality testing · Documentation on request</div></div><div class="market-flag">🇪🇺</div></div>
-        <div class="market-item reveal"><div><div class="market-name">GCC / Middle East</div><div class="market-region">Halal documentation available · UAE, Saudi Arabia, Qatar</div></div><div class="market-flag">🇦🇪</div></div>
-        <div class="market-item reveal"><div><div class="market-name">United Kingdom</div><div class="market-region">UK import documentation supported</div></div><div class="market-flag">🇬🇧</div></div>
-        <div class="market-item reveal"><div><div class="market-name">Southeast Asia</div><div class="market-region">Singapore · Malaysia · Indonesia</div></div><div class="market-flag">🌏</div></div>
-        <div class="market-item reveal"><div><div class="market-name">All Other Markets</div><div class="market-region">Based On requirement</div></div><div class="market-flag">🌐</div></div>    
-      </div>
-    </div>
-    <div class="market-products-col">
-      <div class="section-label" style="margin-top:10px">Registrations & Certifications</div>
-      <h3 class="section-heading" style="font-size:32px;">Trade-Ready <em>Documents</em></h3>
-      <p class="section-sub" style="font-size:14px;margin-bottom:36px;">We handle the paperwork so your shipment clears customs without delays.</p>
-      <div class="market-certifications">
-        <div class="cert-title">Registrations &amp; certificates</div>
-        <div class="cert-grid">
-          <div class="cert-badge reveal">IEC – DGFT</div>
-          <div class="cert-badge reveal">FSSAI</div>
-          <div class="cert-badge reveal">APEDA</div>
-          <div class="cert-badge reveal">Spices Board CRES</div>
-          <div class="cert-badge reveal">Phytosanitary Certificate</div>
-          <div class="cert-badge reveal">Certificate of Origin</div>
-          <div class="cert-badge reveal">NABL Lab COA</div>
-          <div class="cert-badge reveal">Halal Certificate</div>
-        </div>
-        <div class="cert-title">Export tax benefits</div>
-        <div class="cert-grid">
-          <div class="cert-badge reveal">LUT / GST Zero-rated</div>
-          <div class="cert-badge reveal">RoDTEP Eligible</div>
-        </div>
-      </div>
-      <div style="margin-top:48px;padding:28px;background:var(--cream);border-left:3px solid var(--turmeric);">
-        <p style="font-family:'Cormorant Garamond',serif;font-size:18px;font-style:italic;line-height:1.6;color:var(--earth);">"From farm to foreign port, we don't just ship products. We ship trust."</p>
-        <p style="font-size:12px;margin-top:12px;color:var(--text-muted);letter-spacing:0.06em;text-transform:uppercase;">— The Founders: Rajesh Kanna RR, Founder &amp; Managing Director <br> — Divia AS, Co-Founder &amp; Operations Director</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="contact-layout">
-    <div>
-      <div class="section-label">Get in Touch</div>
-      <h2 class="section-heading">Start Your <em>Sourcing</em> Journey</h2>
-      <p style="font-size:15px;line-height:1.7;color:rgba(247,242,232,0.6);max-width:400px;margin-bottom:48px;">Whether you need a sample, a bulk quote, or just want to understand what's possible, reach out directly. We respond within 24 hours.</p>
-      <div class="contact-info">
-        <div><div class="contact-item-label">Email</div><div class="contact-item-val"><a href="mailto:export@luckyauraorigins.com">export@luckyauraorigins.com</a></div></div>
-        <div><div class="contact-item-label">WhatsApp / Phone</div><div class="contact-item-val"><a href="https://wa.me/919940111809">+91 9940 111 809</a></div></div>
-        <div><div class="contact-item-label">Base of Operations</div><div class="contact-item-val">Pondicherry, India</div></div>
-        <div><div class="contact-item-label">Registrations</div><div class="contact-item-val"><a href="docs/IEC-Certificate.pdf" download="Lucky-Aura-Origins-IEC-Certificate.pdf" class="reg-link" title="Download IEC certificate">IEC: AANFL6073D ⬇</a><br>GSTIN: 34AANFL6073D1ZA</div></div>
-      </div>
-    </div>
-    <div>
-      <div class="contact-form">
-
-        <div class="form-row">
-          <div class="form-field">
-            <label class="form-label" for="f-name">Your Name *</label>
-            <input type="text" class="form-input" placeholder="John Smith" id="f-name"/>
-          </div>
-          <div class="form-field">
-            <label class="form-label" for="f-company">Company</label>
-            <input type="text" class="form-input" placeholder="Acme Imports Ltd" id="f-company"/>
-          </div>
-        </div>
- 
-        <div class="form-row">
-          <div class="form-field">
-            <label class="form-label" for="f-email">Email *</label>
-            <input type="email" class="form-input" placeholder="john@company.com" id="f-email"/>
-          </div>
-          <div class="form-field">
-            <label class="form-label" for="f-country">Country</label>
-            <input type="text" class="form-input" placeholder="USA / UAE / UK" id="f-country"/>
-          </div>
-        </div>
- 
-        <div class="form-field">
-          <label class="form-label" for="f-product">Product of Interest</label>
-          <select class="form-select form-input" id="f-product">
-            <option value="">Select a product…</option>
-            <option>Turmeric Fingers</option>
-            <option>Turmeric Powder</option>
-            <option>Moringa Powder</option>
-            <option>Moringa Seeds</option>
-          </select>
-        </div>
- 
-        <div class="form-field">
-          <label class="form-label" for="f-message">Message / Requirements</label>
-          <textarea class="form-textarea" id="f-message" placeholder="Tell us your quantity, packaging preference, destination port and any quality specs…"></textarea>
-        </div>
- 
-        <button type="button" class="form-submit" onclick="handleSubmit()">Send Inquiry →</button>
-        <div id="form-success"></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- MAIN FOOTER -->
-<footer>
-  <div class="footer-logo" onclick="showPage('main')"><img src="Primary logo Dark.png" alt="Lucky Aura Origins logo" class="brand-logo-img"/><span class="brand-text">Lucky Aura <span style="color:var(--turmeric)">Origins</span></span></div>
-  <!-- TODO: add IEC, FSSAI and GST numbers here once ready, e.g. "IEC: XXXXXXXXXX · FSSAI: XXXXXXXXXXXXXX · GSTIN: XXXXXXXXXXXXXXX" -->
-  <div class="footer-mid">Lucky Aura Origins LLP <br>121/1, AKD Garden, Reddiyarpalayam, <br> Pondicherry, India <br>
-  <span class="footer-reg"><span>IEC: AANFL6073D</span><span>, GSTIN: 34AANFL6073D1ZA</span></span>
-  <br>© 2026 Lucky Aura Origins. All rights reserved.</div>
-  <div class="footer-right">
-    <a href="mailto:export@luckyauraorigins.com" style="color:var(--turmeric);text-decoration:none;display:block;margin-bottom:4px;">export@luckyauraorigins.com</a>
-    <a href="https://wa.me/919940111809" style="color:rgba(247,242,232,0.35);text-decoration:none;">+91 9940 111 809</a>
-  </div>
-</footer>
- 
-</div><!-- end #page-main -->
-
-
-<!-- ═══════════════════════════════════════════
-     PAGE: ORDERS
-═══════════════════════════════════════════ -->
-<div id="page-orders" class="hidden">
- 
-  <!-- Hero banner -->
-  <div class="orders-page-hero">
-    <div class="orders-page-hero-inner">
-      <div class="page-eyebrow">Orders & Quotes</div>
-      <h1>Products <em>&</em><br>Quote Request</h1>
-      <p>Explore our Turmeric and Moringa range, then send a quote request. We respond within 24 hours with a formal quotation based on your product, quantity and destination.</p>
-      <div class="hero-badge-pills">
-        <div class="hero-badge-pill">24-hr Quote Turnaround</div>
-        <div class="hero-badge-pill">Sample Packs Available</div>
-        <div class="hero-badge-pill">Trial Orders Welcome</div>
-        <div class="hero-badge-pill">Private Label</div>
-      </div>
-    </div>
-  </div>
-
-   <!-- Tabs -->
-  <div class="orders-tabs-bar">
-    <button class="otab active" onclick="switchOrderTab('pricing',this)">Products & Quote</button>
-    <button class="otab" onclick="switchOrderTab('terms',this)">Payment & Terms</button>
-  </div>
-
-   <!-- TAB: Products & Quote -->
-  <div class="otab-panel active" id="otab-pricing">
-    <div class="section-label">Our Products</div>
-    <h2 class="section-heading">Product Benefits & <em>Quote Request</em></h2>
-    <p class="section-sub">Pricing is quoted per inquiry and confirmed after sample approval. Share your product, quantity and destination and we will do the rest.</p>
-    <div class="price-layout">
+  <!-- HERO -->
+  <section id="hero">
+    <div class="wrap hero-grid">
       <div>
-        <table class="price-table reveal">
-          <thead>
-            <tr><th>Product</th><th>Benefits</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>🌿 Turmeric Fingers<div class="price-moq">Erode, Tamil Nadu, India · polished</div></td>
-              <td><button type="button" class="benefit-btn" onclick="openBenefits('turmeric-fingers')">View Benefits</button></td>
-            </tr>
-            <tr>
-              <td>🌿 Turmeric Powder<div class="price-moq">Erode, Tamil Nadu, India · 3–5% curcumin</div></td>
-              <td><button type="button" class="benefit-btn" onclick="openBenefits('turmeric-powder')">View Benefits</button></td>
-            </tr>
-            <tr>
-              <td>🌱 Moringa Powder<div class="price-moq">South Tamil Nadu, India · nutrient-rich</div></td>
-              <td><button type="button" class="benefit-btn" onclick="openBenefits('moringa-powder')">View Benefits</button></td>
-            </tr>
-            <tr>
-              <td>🌱 Moringa Seeds<div class="price-moq">South Tamil Nadu, India · dried &amp; cleaned</div></td>
-              <td><button type="button" class="benefit-btn" onclick="openBenefits('moringa-seeds')">View Benefits</button></td>
-            </tr>
-          </tbody>
-        </table>
-        <p class="disclaimer-note">* Pricing is quoted per inquiry and confirmed after sample approval. Packaging, certification and freight are quoted separately, and prices are subject to market fluctuation.</p>
+        <div class="pill">🌿 From South India's Farms</div>
+        <h1><em>Premium</em> Turmeric &amp; <em>Pure</em> Moringa, World&#8209;Ready.</h1>
+        <p class="hero-sub">Sourced directly from South India's trusted farming areas and delivered to markets around the world, with batch-wise lab reports and complete export documentation.</p>
+        <div class="hero-cta">
+          <button class="btn btn-gold" onclick="showPage('orders','pricing')">Request a Quote →</button>
+          <a class="btn btn-ghost" onclick="navTo('products')">View Products</a>
+        </div>
+        <a class="promo" onclick="showPage('orders','retail')"><span>🇮🇳</span><span><b>New:</b> Domestic bulk &amp; retail orders from 1 kg across India</span><span>→</span></a>
       </div>
-      <div class="price-sidebar">
-        <div class="sidebar-card reveal">
-          <div class="sidebar-card-title">📝 Quote Request</div>
-          <p>Select a product and enter the quantity you need. We will send you a formal quotation.</p>
-          <div style="margin-top:16px;display:flex;flex-direction:column;gap:12px;">
-            <select class="est-input" id="est-product" aria-label="Product">
-              <option value="">— Select product —</option>
-              <option>Turmeric Fingers</option>
-              <option>Turmeric Powder</option>
-              <option>Moringa Powder</option>
-              <option>Moringa Seeds</option>
-            </select>
-            <input type="number" class="est-input" id="est-kgs" placeholder="Quantity in KG" min="1" aria-label="Quantity in kilograms"/>
-            <input type="text" class="est-input" id="q-name" placeholder="Your name *" aria-label="Your name"/>
-            <input type="email" class="est-input" id="q-email" placeholder="Email *" aria-label="Email"/>
-            <input type="text" class="est-input" id="q-country" placeholder="Destination country" aria-label="Destination country"/>
-            <textarea class="est-input" id="q-message" rows="3" placeholder="Packaging, destination port, quality specs…" aria-label="Message"></textarea>
-          </div>
-          <button type="button" class="sidebar-cta" id="q-btn" onclick="handleOrderInquiry()">Send Inquiry →</button>
-          <div id="q-success" style="display:none;margin-top:14px;padding:14px 16px;background:rgba(74,94,58,0.12);border:1px solid var(--sage);color:var(--earth);font-size:13px;line-height:1.6;"></div>
-        </div>
- 
-        <div class="sidebar-card reveal">
-          <div class="sidebar-card-title">📦 What's Included</div>
-          <ul class="sidebar-list">
-            <li>NABL-certified lab COA for every batch</li>
-            <li>Phytosanitary certificate from the Government of India</li>
-            <li>Certificate of Origin (COO)</li>
-            <li>FSSAI &amp; APEDA compliance documentation</li>
-            <li>Commercial invoice, packing list and B/L support</li>
-            <li>LUT / GST zero-rated export</li>
-          </ul>
-        </div>
-        <div class="sidebar-card reveal">
-          <div class="sidebar-card-title">🚢 Incoterms We Offer</div>
-          <div class="incoterm-grid">
-            <div class="incoterm-item"><div class="incoterm-code">FOB — Free On Board</div><div class="incoterm-desc">Risk transfers at the Indian port. Best for experienced importers with their own freight forwarder.</div></div>
-            <div class="incoterm-item"><div class="incoterm-code">CIF — Cost, Insurance &amp; Freight</div><div class="incoterm-desc">We arrange freight and insurance to your destination port.</div></div>
-            <div class="incoterm-item"><div class="incoterm-code">DAP — Delivered At Place</div><div class="incoterm-desc">We deliver to your named destination, subject to order size and requirements.</div></div>
-          </div>
-        </div>
+      <div class="hero-visual">
+        <div class="hv hv1"><img src="Turmeric Powder.jpg" alt="Erode turmeric" onerror="this.remove()"/></div>
+        <div class="hv hv2"><img src="Moringa Powder.jpg" alt="South Indian moringa" onerror="this.remove()"/></div>
+        <div class="chip chip1"><b>COA</b>with every batch</div>
+        <div class="chip chip2"><b>FOB</b>shipping terms</div>
       </div>
     </div>
-  </div>
+  </section>                                
 
+  <!-- TICKER -->
+  <div class="ticker"><div class="track" id="track">
+    <span>Erode Turmeric</span><span>High Curcumin 3–5%</span><span>South Indian Moringa</span><span>Food Grade</span><span>Batch-wise Lab Reports</span>
+  </div></div>
 
-  <!-- TAB: Terms -->
-  <div class="otab-panel" id="otab-terms">
-    <div class="section-label">Trade Terms</div>
-    <h2 class="section-heading">Payment & <em>Conditions</em></h2>
-    <p class="section-sub">Standard export trading terms we follow. All terms are negotiable for long-term buyers and regular importers.</p>
-    <div class="terms-grid">
-      <div class="term-card reveal"><div class="term-icon">💳</div><div class="term-title">Payment Terms</div><div class="term-body"><strong>New buyers:</strong> 100% advance (T/T wire transfer) or Letter of Credit (LC).</div></div>
-      <div class="term-card reveal"><div class="term-icon">📋</div><div class="term-title">Order Lead Time</div><div class="term-body"><strong>Samples:</strong> Dispatched within 24 hours of payment.<br><br><strong>Bulk orders (including packaging and labelling):</strong> 1–2 working days from order confirmation, depending on product and quantity.</div></div>
-      <div class="term-card reveal"><div class="term-icon">🧾</div><div class="term-title">Export Documents</div><div class="term-body">Every shipment includes the standard document set listed in our <a onclick="showPage('main');setTimeout(()=>document.getElementById('guide').scrollIntoView({behavior:'smooth'}),60)">Importer's Guide</a>, plus any destination-specific certificates required.</div></div>
-      <div class="term-card reveal"><div class="term-icon">📦</div><div class="term-title">Packaging Standards</div><div class="term-body">Default: food-grade multi-layer PP/HDPE bags (25 kg) packed in corrugated cartons. Vacuum-sealed and moisture-proof packing, as well as private label and retail packs, are available on request.</div></div>
-      <div class="term-card reveal"><div class="term-icon">🔬</div><div class="term-title">Quality Assurance</div><div class="term-body">Every batch is tested at NABL-accredited labs for pesticide residues, aflatoxins, moisture content, ash content and heavy metals. The COA is shared before shipment.</div></div>
-      <div class="term-card reveal"><div class="term-icon">🛡️</div><div class="term-title">Disputes & Returns</div><div class="term-body">Quality claims must be raised within 14 days of port arrival, with a report from an ISO/IEC 17025-accredited lab in the destination country. Claims are handled case by case, with partial credit or a replacement shipment.</div></div>
+  <!-- WHY US -->
+  <section id="why">
+    <div class="wrap">
+      <div class="center">
+        <div class="eyebrow">Why Lucky Aura Origins</div>
+        <h2 class="title">Built for <em>Serious</em> Buyers</h2>
+        <p class="lead center">We're not middlemen. We are hands-on partners who handle sourcing, compliance, documentation and logistics, so you get clean, consistent supply.</p>
+      </div>
+      <div class="trust">
+        <span>🏛️ IEC Registered Exporter</span><span>✅ FSSAI Compliant</span><span>🌿 APEDA Registered</span><span>🔬 NABL Lab Tested</span><span>📦 FOB</span><span>🛡️ LUT / GST Zero-rated</span>
+      </div>
+      <div class="stats">
+        <div class="stat reveal"><div class="stat-num" data-count="2">0</div><div class="stat-label">Flagship export products</div></div>
+        <div class="stat reveal"><div class="stat-num" data-count="4">0</div><div class="stat-label">Product forms available</div></div>
+        <div class="stat reveal"><div class="stat-num" data-count="5">0</div><div class="stat-label">Export market regions</div></div>
+        <div class="stat reveal"><div class="stat-num" data-count="24" data-suffix=" hr">0</div><div class="stat-label">Quote turnaround</div></div>
+      </div>
+      <div class="grid3">
+        <div class="card reveal"><div class="n">01</div><h3>Traceable Farm Origins</h3><p>Every product is sourced from identified farms and cooperatives across South India. We provide origin certificates, farm location maps and harvest batch records on request.</p></div>
+        <div class="card reveal"><div class="n">02</div><h3>Full Compliance Handling</h3><p>We manage the export paperwork end to end, from phytosanitary and origin certificates to lab COAs. Every document is prepared to meet your import requirements and support smooth customs clearance at your destination.</p></div>
+        <div class="card reveal"><div class="n">03</div><h3>Flexible Orders</h3><p>New to Indian imports? We offer trial shipments and sample packs, and we ship from the ports of Chennai. Minimum order quantity is confirmed in your quote.</p></div>
+        <div class="card reveal"><div class="n">04</div><h3>Lab-Tested Every Batch</h3><p>All products are tested at NABL-accredited labs for pesticide residues, aflatoxins, moisture and heavy metals before shipment. The COA is shared with every order.</p></div>
+        <div class="card reveal"><div class="n">05</div><h3>Export-Ready Packaging</h3><p>Bulk and Retail-ready packs are available. We handle moisture-proof packaging, vacuum sealing and carton markings to meet destination-market specifications.</p></div>
+        <div class="card reveal"><div class="n">06</div><h3>Responsive Communication</h3><p>Direct contact with the founders, Rajesh Kanna and Divia. No call centres, no delays. WhatsApp, email or video call, we move at your pace.</p></div>
+      </div>
     </div>
-  </div>
- 
-  <!-- Orders Footer -->
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products">
+    <div class="wrap">
+      <div class="center">
+        <div class="eyebrow">Our Products</div>
+        <h2 class="title">Farm-to-Export <em>Product Catalogue</em></h2>
+        <p class="lead center">Sourced from trusted farms across South India and packed for global markets. Every shipment is backed by a batch-specific Certificate of Analysis.</p>
+      </div>
+      <div class="grid3">
+              <article class="pcard reveal">
+          <div class="pimg" data-emoji="🌿"><img src="Turmeric Powder.jpg" alt="Turmeric powder" style="object-position:right center" onerror="this.parentNode.classList.add('noimg');this.remove()"/></div>
+          <div class="pbody"><span class="ptag">01 · Erode, Tamil Nadu</span><h3>Turmeric Powder</h3>
+            <p>Fine powder with curcumin 3–5% as per lab report. For spice blends, sauces, supplements and beverages.</p>
+            <div class="chips"><span>Curcumin 3–5%</span><span>Food grade</span><span>Sample Pack</span></div>
+            <div class="pact"><a class="link" onclick="openBenefits('turmeric-powder')">View benefits →</a><button class="btn btn-sm" onclick="quoteFor('Turmeric Powder')">Get quote</button></div></div>
+        </article>
+        <article class="pcard reveal">
+          <div class="pimg" data-emoji="🌱"><img src="Moringa Powder.jpg" alt="Moringa powder" onerror="this.parentNode.classList.add('noimg');this.remove()"/></div>
+          <div class="pbody"><span class="ptag">02 · South Tamil Nadu</span><h3>Moringa Powder</h3>
+            <p>Dried Moringa leaf powder, rich in iron, vitamin C and protein. Growing export demand in Europe and GCC markets.</p>
+            <div class="chips"><span>Food grade</span><span>Halal documentation</span><span>EU MRL testing</span></div>
+            <div class="pact"><a class="link" onclick="openBenefits('moringa-powder')">View benefits →</a><button class="btn btn-sm" onclick="quoteFor('Moringa Powder')">Get quote</button></div></div>
+        </article>
+        <article class="pcard reveal">
+          <div class="pimg" data-emoji="🌿"><img src="Turmeric Finger.jpg" alt="Turmeric fingers" onerror="this.parentNode.classList.add('noimg');this.remove()"/></div>
+          <div class="pbody"><span class="ptag">03 · Erode, Tamil Nadu</span><h3>Turmeric Fingers</h3>
+            <p>Whole, polished fingers that keep flavour, colour and aroma until grinding. Suited to spice processors, extraction and the herbal industry.</p>
+            <div class="chips"><span>Polished</span><span>COA per batch</span><span>Organic on request</span></div>
+            <div class="pact"><a class="link" onclick="openBenefits('turmeric-fingers')">View benefits →</a><button class="btn btn-sm" onclick="quoteFor('Turmeric Fingers')">Get quote</button></div></div>
+        </article>
+        <article class="pcard reveal">
+          <div class="pimg" data-emoji="🌱"><img src="Moringa Seed.jpg" alt="Moringa seeds" style="object-position:right center" onerror="this.parentNode.classList.add('noimg');this.remove()"/></div>
+          <div class="pbody"><span class="ptag">04 · South Tamil Nadu</span><h3>Moringa Seeds</h3>
+            <p>Dried and cleaned seeds for oil extraction, cosmetics and sowing. Purity and moisture per lab report.</p>
+            <div class="chips"><span>Cleaned</span><span>Lab reports on request</span></div>
+            <div class="pact"><a class="link" onclick="openBenefits('moringa-seeds')">View benefits →</a><button class="btn btn-sm" onclick="quoteFor('Moringa Seeds')">Get quote</button></div></div>
+        </article>
+        <article class="pcard reveal">
+          <div class="pimg" data-emoji="💊"><img src="Moringa Capsules.jpg" alt="Moringa capsules" style="object-position:left center" onerror="this.parentNode.classList.add('noimg');this.remove()"/></div>
+          <div class="pbody"><span class="ptag">05 · South Tamil Nadu</span><h3>Moringa Capsules</h3>
+            <p>60 capsules of 500 mg each, available for domestic retailers and resellers in India.</p>
+            <div class="chips"><span>Domestic only</span><span>GST invoice</span></div>
+            <div class="pact"><a class="link" onclick="showPage('orders','retail')">Retail orders →</a><button class="btn btn-sm" onclick="showPage('orders','retail')">Order</button></div></div>
+        </article>
+        <article class="pcard cta reveal">
+          <span class="ptag">Samples &amp; trial orders</span>
+          <h3>Start with a sample</h3>
+          <p>Evaluate a lab-tested sample with COA and origin details before you place a bulk order. Trial shipments are welcome.</p>
+          <button class="btn btn-gold" onclick="showPage('orders','pricing')">Request a sample</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="wrap">
+      <div class="center">
+        <div class="eyebrow">How It Works</div>
+        <h2 class="title">From Inquiry to <em>Delivery</em></h2>
+        <p class="lead center">A streamlined 5-step process designed to make your first import from India, and every one after it, smooth and well documented.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><div class="no">1</div><h3>Send Inquiry</h3><p>Tell us your product, quantity, destination and quality specs via our contact form or WhatsApp.</p></div>
+        <div class="step reveal"><div class="no">2</div><h3>Sample Dispatch</h3><p>We ship lab-tested samples with COA and origin details. Evaluate before you commit.</p></div>
+        <div class="step reveal"><div class="no">3</div><h3>Quote &amp; Agreement</h3><p>Receive a detailed FOB quote with delivery timeline and payment terms.</p></div>
+        <div class="step reveal"><div class="no">4</div><h3>Production &amp; Docs</h3><p>Your order is packed, the final lab test is completed and all export documents are prepared.</p></div>
+        <div class="step reveal"><div class="no">5</div><h3>Shipment &amp; Tracking</h3><p>Cargo is loaded at port and the B/L is shared. We stay in touch until your goods clear customs.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRANSFORM: before / after slider -->
+  <section id="transform">
+    <div class="wrap">
+      <div class="center">
+        <div class="eyebrow">Root to Powder</div>
+        <h2 class="title">Whole Fingers, <em>Fine Powder</em></h2>
+        <p class="lead center">Drag the handle to see polished turmeric fingers on one side and finished turmeric powder on the other.</p>
+      </div>
+      <div class="ba reveal" id="ba" style="--pos:50%">
+        <img class="ba-b" src="Moringa Powder.jpg" alt="Organic Moringa Leaf Powder" onerror="this.remove()"/>
+        <img class="ba-a" src="Turmeric Powder c.jpg" alt="Turmeric Powder" onerror="this.remove()"/>
+        <span class="ba-tag l">Turmeric fingers</span><span class="ba-tag r">Turmeric powder</span>
+        <div class="ba-line"><span>⇆</span></div>
+        <input type="range" min="0" max="100" value="50" aria-label="Drag to compare turmeric fingers and turmeric powder"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="compare">
+    <div class="wrap">
+      <div class="center">
+        <div class="eyebrow">The Difference</div>
+        <h2 class="title" style="color:var(--cream)">Direct sourcing vs. <em>the usual route</em></h2>
+        <p class="lead center">What changes when you buy from a hands-on exporter instead of a chain of intermediaries.</p>
+      </div>
+      <table class="cmp reveal">
+        <thead><tr><th>What you get</th><th class="us">Lucky Aura Origins</th><th>Typical intermediary</th></tr></thead>
+        <tbody>
+          <tr><td>Origin</td><td class="us">Identified farms and cooperatives in Erode and South Tamil Nadu</td><td class="them">Mixed lots, origin often unclear</td></tr>
+          <tr><td>Quality proof</td><td class="us">Batch-specific lab report (COA) shared with every order</td><td class="them">Report only if you ask, often generic</td></tr>
+          <tr><td>Paperwork</td><td class="us">Export documents handled end to end</td><td class="them">You arrange or chase documents</td></tr>
+          <tr><td>Communication</td><td class="us">Direct line to the founders</td><td class="them">Through agents and call centres</td></tr>
+          <tr><td>Trial orders</td><td class="us">Samples and trial shipments welcome</td><td class="them">Large minimums from the start</td></tr>
+          <tr><td>Packaging</td><td class="us">Bulk and Retail</td><td class="them">Standard bulk only</td></tr>
+        </tbody>
+      </table>
+      <p class="cmp-note">General comparison for illustration. Practices vary between suppliers.</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="eyebrow">Importer's Guide</div>
+      <h2 class="title">Everything You Need to <em>Import with Confidence</em></h2>
+      <p class="lead">A quick, plain-language summary of how buying from Lucky Aura Origins works, so you can compare us with other suppliers.</p>
+      <div class="glance">
+        <div class="gc reveal"><b>Products</b><div>Turmeric (fingers, powder) and Moringa (leaf powder, seeds)</div></div>
+        <div class="gc reveal"><b>Origin</b><div>Erode and South Tamil Nadu, India</div></div>
+        <div class="gc reveal"><b>Standard packing</b><div>25 kg food-grade PP/HDPE bags in cartons. Retail packs available or Based on Request</div></div>
+        <div class="gc reveal"><b>Loading ports</b><div>Chennai</div></div>
+        <div class="gc reveal"><b>Shipping terms</b><div>FOB, CIF and DAP, depending on your requirement</div></div>
+        <div class="gc reveal"><b>Payment terms</b><div>Listed under <a onclick="showPage('orders','terms')">Payment &amp; Terms</a></div></div>
+        <div class="gc reveal"><b>Samples</b><div>Available on request, with COA</div></div>
+        <div class="gc reveal"><b>Quote turnaround</b><div>Within 24 hours of your inquiry</div></div>
+      </div>
+      <h3 class="sub">Product Snapshot</h3>
+      <div class="tbl-wrap"><table class="tbl">
+        <thead><tr><th>Product</th><th>Form</th><th>Key specification</th><th>Common uses</th></tr></thead>
+        <tbody>
+          <tr><td>Turmeric Fingers</td><td>Whole, polished</td><td>Curcumin as per batch lab report</td><td>Grinding, extraction, spice and herbal industry</td></tr>
+          <tr><td>Turmeric Powder</td><td>Fine powder</td><td>Curcumin 3–5% (per lab report)</td><td>Spice blends, sauces, supplements, beverages</td></tr>
+          <tr><td>Moringa Powder</td><td>Dried leaf powder</td><td>Moisture, residues and microbial results per COA</td><td>Smoothies, tea, capsules, bakery, fortified foods</td></tr>
+          <tr><td>Moringa Seeds</td><td>Dried and cleaned</td><td>Purity and moisture per lab report</td><td>Oil extraction, cosmetics, sowing</td></tr>
+        </tbody></table></div>
+      <p class="note">Typical values only. The exact specification of each lot is confirmed on its Certificate of Analysis (COA) before shipment.</p>
+      <h3 class="sub">Documents You Receive With Every Shipment</h3>
+      <div class="badges"><span>Commercial Invoice</span><span>Packing List</span><span>Bill of Lading</span><span>Certificate of Origin</span><span>Phytosanitary Certificate</span><span>NABL Lab COA</span><span>FSSAI Certificate</span><span>Destination-specific certificates</span></div>
+    </div>
+  </section>
+
+          <!-- MARKETS: animated route map (left) + documents (right) -->
+  <section id="markets">
+    <div class="wrap mk">
+      <div>
+        <div class="eyebrow">Export Markets</div>
+        <h2 class="title" style="font-size:clamp(30px,3.2vw,40px)">Where We <em>Ship</em></h2>
+        <p class="lead" style="margin-bottom:24px">From the farms of Erode and South Tamil Nadu, through our loading ports at Chennai, to buyers worldwide. Don't see your country? Contact us.</p>
+        <div class="journey-map reveal">
+        <svg viewBox="-8 0 816 556" role="img" aria-label="Route from farms in Tamil Nadu to the ports of Chennai, then to the US, EU, GCC, UK, Southeast Asia and the rest of the world">
+          <path id="lane-f" class="lane" pathLength="1" style="--i:0" d="M90 285 L300 285"/>
+          <path id="lane-0" class="lane" pathLength="1" style="--i:1" d="M300 285 C440 285 440 47.5 580 47.5"/>
+          <path id="lane-1" class="lane" pathLength="1" style="--i:2" d="M300 285 C440 285 440 142.5 580 142.5"/>
+          <path id="lane-2" class="lane" pathLength="1" style="--i:3" d="M300 285 C440 285 440 237.5 580 237.5"/>
+          <path id="lane-3" class="lane" pathLength="1" style="--i:4" d="M300 285 C440 285 440 332.5 580 332.5"/>
+          <path id="lane-4" class="lane" pathLength="1" style="--i:5" d="M300 285 C440 285 440 427.5 580 427.5"/>
+          <path id="lane-5" class="lane" pathLength="1" style="--i:6" d="M300 285 C440 285 440 522.5 580 522.5"/>
+          <g class="ship" opacity="0"><animate attributeName="opacity" to="1" dur="0.01s" begin="2.4s" fill="freeze"/><animateMotion dur="4s" begin="2.4s" repeatCount="indefinite"><mpath href="#lane-f"/></animateMotion><g transform="translate(0,-5) scale(1.25)"><rect class="cn1" x="-13" y="-9" width="16" height="10"/><path class="hull" d="M5 -5H9.5L13 -1V3H5Z"/><circle class="wh" cx="-7" cy="3" r="2.6"/><circle class="wh" cx="8" cy="3" r="2.6"/></g></g>
+          <g class="ship" opacity="0"><animate attributeName="opacity" to="1" dur="0.01s" begin="3.0s" fill="freeze"/><animateMotion dur="4.5s" begin="3.0s" repeatCount="indefinite"><mpath href="#lane-0"/></animateMotion><g transform="translate(0,-5) scale(1.25)"><path class="hull" d="M-15 0H15L11 7H-11Z"/><rect class="cn1" x="-11" y="-7" width="7" height="7"/><rect class="cn2" x="-3" y="-7" width="7" height="7"/><rect class="br" x="6" y="-10" width="6" height="10"/></g></g>
+          <g class="ship" opacity="0"><animate attributeName="opacity" to="1" dur="0.01s" begin="3.6s" fill="freeze"/><animateMotion dur="4.5s" begin="3.6s" repeatCount="indefinite"><mpath href="#lane-1"/></animateMotion><g transform="translate(0,-5) scale(1.25)"><path class="hull" d="M-15 0H15L11 7H-11Z"/><rect class="cn1" x="-11" y="-7" width="7" height="7"/><rect class="cn2" x="-3" y="-7" width="7" height="7"/><rect class="br" x="6" y="-10" width="6" height="10"/></g></g>
+          <g class="ship" opacity="0"><animate attributeName="opacity" to="1" dur="0.01s" begin="4.2s" fill="freeze"/><animateMotion dur="4.5s" begin="4.2s" repeatCount="indefinite"><mpath href="#lane-2"/></animateMotion><g transform="translate(0,-5) scale(1.25)"><path class="hull" d="M-15 0H15L11 7H-11Z"/><rect class="cn1" x="-11" y="-7" width="7" height="7"/><rect class="cn2" x="-3" y="-7" width="7" height="7"/><rect class="br" x="6" y="-10" width="6" height="10"/></g></g>
+          <g class="ship" opacity="0"><animate attributeName="opacity" to="1" dur="0.01s" begin="4.8s" fill="freeze"/><animateMotion dur="4.5s" begin="4.8s" repeatCount="indefinite"><mpath href="#lane-3"/></animateMotion><g transform="translate(0,-5) scale(1.25)"><path class="hull" d="M-15 0H15L11 7H-11Z"/><rect class="cn1" x="-11" y="-7" width="7" height="7"/><rect class="cn2" x="-3" y="-7" width="7" height="7"/><rect class="br" x="6" y="-10" width="6" height="10"/></g></g>
+          <g class="ship" opacity="0"><animate attributeName="opacity" to="1" dur="0.01s" begin="5.4s" fill="freeze"/><animateMotion dur="4.5s" begin="5.4s" repeatCount="indefinite"><mpath href="#lane-4"/></animateMotion><g transform="translate(0,-5) scale(1.25)"><path class="hull" d="M-15 0H15L11 7H-11Z"/><rect class="cn1" x="-11" y="-7" width="7" height="7"/><rect class="cn2" x="-3" y="-7" width="7" height="7"/><rect class="br" x="6" y="-10" width="6" height="10"/></g></g>
+          <g class="ship" opacity="0"><animate attributeName="opacity" to="1" dur="0.01s" begin="6.0s" fill="freeze"/><animateMotion dur="4.5s" begin="6.0s" repeatCount="indefinite"><mpath href="#lane-5"/></animateMotion><g transform="translate(0,-5) scale(1.25)"><path class="hull" d="M-15 0H15L11 7H-11Z"/><rect class="cn1" x="-11" y="-7" width="7" height="7"/><rect class="cn2" x="-3" y="-7" width="7" height="7"/><rect class="br" x="6" y="-10" width="6" height="10"/></g></g>
+          <g class="node"><circle cx="90" cy="285" r="22"/><text x="90" y="293" class="ico">🌿</text><text x="90" y="343" class="lbl">Farms</text><text x="90" y="369" class="sm">Erode &amp; South Tamil Nadu</text></g>
+          <g class="node"><circle cx="300" cy="285" r="26"/><text x="300" y="294" class="ico">⚓</text><text x="300" y="345" class="lbl">Loading ports</text><text x="300" y="371" class="sm">Chennai</text></g>
+          <g class="dest"><rect x="580" y="21.5" width="220" height="52" rx="26"/><text x="690" y="54.5">🇺🇸 USA</text></g>
+          <g class="dest"><rect x="580" y="116.5" width="220" height="52" rx="26"/><text x="690" y="149.5">🇪🇺 Europe</text></g>
+          <g class="dest"><rect x="580" y="211.5" width="220" height="52" rx="26"/><text x="690" y="244.5">🇦🇪 GCC</text></g>
+          <g class="dest"><rect x="580" y="306.5" width="220" height="52" rx="26"/><text x="690" y="339.5">🇬🇧 UK</text></g>
+          <g class="dest"><rect x="580" y="401.5" width="220" height="52" rx="26"/><text x="690" y="434.5">🌏 Southeast Asia</text></g>
+          <g class="dest"><rect x="580" y="496.5" width="220" height="52" rx="26"/><text x="690" y="529.5">🌐 Rest of World</text></g>
+        </svg>
+        </div>
+      </div>
+      <div>
+        <div class="eyebrow">Registrations &amp; Certifications</div>
+        <h2 class="title" style="font-size:clamp(30px,3.2vw,40px)">Trade-Ready <em>Documents</em></h2>
+        <p class="lead" style="margin-bottom:24px">We handle the paperwork so your shipment clears customs without delays.</p>
+        <div class="sub2">Registrations &amp; certificates</div>
+        <div class="badges"><span>IEC – DGFT</span><span>FSSAI</span><span>APEDA</span><span>Spices Board CRES</span><span>Phytosanitary Certificate</span><span>Certificate of Origin</span><span>NABL Lab COA</span><span>Halal Certificate</span></div>
+        <div class="sub2">Export tax benefits</div>
+        <div class="badges" style="margin-bottom:36px"><span>LUT / GST Zero-rated</span><span>RoDTEP Eligible</span></div>
+        <div class="quote"><p>"From farm to foreign port, we don't just ship products. We ship trust."</p>
+          <small>— Rajesh Kanna RR, Founder &amp; Managing Director<br>— Divia AS, Co-Founder &amp; Operations Director</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="center"><div class="eyebrow">FAQ</div><h2 class="title">Questions <em>importers ask</em></h2>
+        <p class="lead center">Can't find your answer? WhatsApp us and we'll reply within 24 hours.</p></div>
+      <div class="faq">
+        <details><summary>What is the minimum order quantity?</summary><p>The minimum order quantity is confirmed in your quote, based on the product and destination. Trial shipments and sample packs are available if you are new to Indian imports.</p></details>
+        <details><summary>Can I get samples before ordering?</summary><p>Yes. Samples are available on request with a COA and origin details, and are dispatched within 24 hours of payment.</p></details>
+        <details><summary>Which shipping terms do you offer?</summary><p>FOB, CIF and DAP. FOB suits importers with their own freight forwarder, CIF includes freight and insurance to your port, and DAP delivers to your named place, subject to order size.</p></details>
+        <details><summary>What are your payment terms?</summary><p>New buyers pay 100% in advance by T/T wire transfer, or use a Letter of Credit. Terms are negotiable for long-term and regular buyers.</p></details>
+        <details><summary>Which documents come with a shipment?</summary><p>Commercial invoice, packing list, bill of lading, certificate of origin, phytosanitary certificate, NABL lab COA, FSSAI certificate and any destination-specific certificates.</p></details>
+        <details><summary>How is quality tested?</summary><p>Every batch is tested at NABL-accredited labs for pesticide residues, aflatoxins, moisture, ash and heavy metals, and the COA is shared before shipment.</p></details>
+        <details><summary>What pack sizes are available?</summary><p>The standard export pack is a 25 kg food-grade bag in a carton, with moisture-proof packaging, vacuum sealing and carton markings for your destination market. Retail-ready packs are available on request.</p></details>
+        <details><summary>Do you sell within India?</summary><p>Yes. Retailers and resellers in India can order from 1 kg with a GST invoice. See the <a class="link" onclick="showPage('orders','retail')">Domestic Retail tab</a>.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap ct">
+      <div>
+        <div class="eyebrow">Get in Touch</div>
+        <h2 class="title" style="color:var(--cream)">Start Your <em>Sourcing</em> Journey</h2>
+        <p class="lead">Whether you need a sample, a bulk quote, or just want to understand what's possible, reach out directly. We respond within 24 hours.</p>
+        <div class="ct-btns">
+          <a class="btn btn-wa" href="https://wa.me/919940111809?text=Hi%20Lucky%20Aura%20Origins%2C%20I%20am%20interested%20in%20your%20products." target="_blank" rel="noopener">💬 WhatsApp</a>
+          <a class="btn btn-line" href="mailto:export@luckyauraorigins.com">✉️ Email us</a>
+        </div>
+        <div class="info">
+          <div><small>Email</small><a href="mailto:export@luckyauraorigins.com">export@luckyauraorigins.com</a></div>
+          <div><small>WhatsApp / Phone</small><a href="https://wa.me/919940111809">+91 9940 111 809</a></div>
+          <div><small>Base of operations</small>Pondicherry, India</div>
+          <div><small>Registrations</small><a href="docs/IEC-Certificate.pdf" download="Lucky-Aura-Origins-IEC-Certificate.pdf" title="Download IEC certificate">IEC: AANFL6073D ⬇</a><br>GSTIN: 34AANFL6073D1ZA</div>
+        </div>
+      </div>
+      <div class="form">
+        <div class="row2">
+          <div class="fld"><label for="f-name">Your Name *</label><input class="in" id="f-name" placeholder="John Smith"/></div>
+          <div class="fld"><label for="f-company">Company</label><input class="in" id="f-company" placeholder="Acme Imports Ltd"/></div>
+        </div>
+        <div class="row2">
+          <div class="fld"><label for="f-email">Email *</label><input class="in" type="email" id="f-email" placeholder="john@company.com"/></div>
+          <div class="fld"><label for="f-country">Country</label><input class="in" id="f-country" placeholder="USA / UAE / UK"/></div>
+        </div>
+        <div class="fld"><label for="f-product">Product of Interest</label>
+          <select class="in" id="f-product"><option value="">Select a product…</option><option>Turmeric Fingers</option><option>Turmeric Powder</option><option>Moringa Powder</option><option>Moringa Seeds</option></select></div>
+        <div class="fld"><label for="f-message">Message / Requirements</label><textarea class="in" id="f-message" placeholder="Tell us your quantity, packaging preference, destination port and any quality specs…"></textarea></div>
+        <button type="button" class="btn btn-gold" id="f-btn" onclick="handleContact()" style="align-self:flex-start">Send Inquiry →</button>
+        <div class="ok" id="f-ok"></div>
+      </div>
+    </div>
+  </section>
+  </div><!-- /pageMain -->
+
+  <!-- ═════════ ORDERS PAGE ═════════ -->
+  <div id="pageOrders" class="hidden">
+    <div class="o-hero">
+      <div class="wrap">
+        <div class="eyebrow">Orders &amp; Quotes</div>
+        <h1>Products <em>&amp;</em> Quote Request</h1>
+        <p>Explore our turmeric and moringa range, then send a quote request. We respond within 24 hours with a formal quotation based on your product, quantity and destination.</p>
+        <div class="pills"><span>24-hr quote turnaround</span><span>Sample packs available</span><span>Trial orders welcome</span></div>
+      </div>
+    </div>
+    <div class="tabs">
+      <button class="tab active" data-tab="pricing" onclick="switchTab('pricing')">Products &amp; Quote</button>
+      <button class="tab" data-tab="terms" onclick="switchTab('terms')">Payment &amp; Terms</button>
+      <button class="tab" data-tab="retail" onclick="switchTab('retail')">Domestic Bulk / Retail (India)</button>
+    </div>
+
+    <!-- Tab: export quote -->
+    <div class="panel active" id="tab-pricing"><div class="wrap">
+      <div class="eyebrow">Our Products</div>
+      <h2 class="title">Product Benefits &amp; <em>Quote Request</em></h2>
+      <p class="lead">Pricing is quoted per inquiry and confirmed after sample approval. Share your product, quantity and destination and we will do the rest.</p>
+      <div class="two">
+        <div>
+          <table class="price">
+            <thead><tr><th>Product</th><th>Benefits</th></tr></thead>
+            <tbody>
+              <tr><td>🌿 Turmeric Fingers<small>Erode, Tamil Nadu, India · polished</small></td><td><button class="bbtn" onclick="openBenefits('turmeric-fingers')">View Benefits</button></td></tr>
+              <tr><td>🌿 Turmeric Powder<small>Erode, Tamil Nadu, India · 3–5% curcumin</small></td><td><button class="bbtn" onclick="openBenefits('turmeric-powder')">View Benefits</button></td></tr>
+              <tr><td>🌱 Moringa Powder<small>South Tamil Nadu, India · nutrient-rich</small></td><td><button class="bbtn" onclick="openBenefits('moringa-powder')">View Benefits</button></td></tr>
+              <tr><td>🌱 Moringa Seeds<small>South Tamil Nadu, India · dried &amp; cleaned</small></td><td><button class="bbtn" onclick="openBenefits('moringa-seeds')">View Benefits</button></td></tr>
+            </tbody>
+          </table>
+          <p class="note">* Pricing is quoted per inquiry and confirmed after sample approval. Packaging, certification and freight are quoted separately, and prices are subject to market fluctuation.</p>
+        </div>
+        <div class="side">
+          <div class="box">
+            <h4>📝 Quote Request</h4>
+            <p>Select a product and enter the quantity you need. We will send you a formal quotation.</p>
+            <div class="est">
+              <select class="in" id="est-product" aria-label="Product"><option value="">— Select product —</option><option>Turmeric Fingers</option><option>Turmeric Powder</option><option>Moringa Powder</option><option>Moringa Seeds</option></select>
+              <input class="in" type="number" id="est-kgs" placeholder="Quantity in KG" min="1" aria-label="Quantity in kilograms"/>
+              <input class="in" id="q-name" placeholder="Your name *" aria-label="Your name"/>
+              <input class="in" type="email" id="q-email" placeholder="Email *" aria-label="Email"/>
+              <input class="in" id="q-country" placeholder="Destination country" aria-label="Destination country"/>
+              <textarea class="in" id="q-message" rows="3" placeholder="Packaging, destination port, quality specs…" aria-label="Message"></textarea>
+              <button class="btn btn-gold" id="q-btn" onclick="handleQuote()" style="justify-content:center">Send Inquiry →</button>
+              <div class="ok" id="q-ok" style="color:var(--earth);background:rgba(28,23,18,.06)"></div>
+            </div>
+          </div>
+          <div class="box"><h4>📦 What's Included</h4><ul>
+            <li>NABL-certified lab COA for every batch</li><li>Phytosanitary certificate from the Government of India</li><li>Certificate of Origin (COO)</li><li>FSSAI &amp; APEDA compliance documentation</li><li>Commercial invoice, packing list and B/L support</li><li>LUT / GST zero-rated export</li></ul></div>
+          <div class="box"><h4>🚢 Incoterms We Offer</h4>
+            <div class="incoterm"><b>FOB — Free On Board</b><small>Risk transfers at the Indian port. Best for experienced importers with their own freight forwarder.</small></div>
+            <div class="incoterm"><b>CIF — Cost, Insurance &amp; Freight (Optional)</b><small>We arrange freight and insurance to your destination port.</small></div>
+            <div class="incoterm"><b>DAP — Delivered At Place (Optional)</b><small>We deliver to your named destination, subject to order size and requirements.</small></div></div>
+        </div>
+      </div>
+    </div></div>
+
+    <!-- Tab: terms -->
+    <div class="panel" id="tab-terms"><div class="wrap">
+      <div class="eyebrow">Trade Terms</div>
+      <h2 class="title">Payment &amp; <em>Conditions</em></h2>
+      <p class="lead">Standard export trading terms we follow. All terms are negotiable for long-term buyers and regular importers.</p>
+      <div class="tgrid">
+        <div class="tcard"><div class="ic">💳</div><h4>Payment Terms</h4><p><strong>New buyers:</strong> 100% advance (T/T wire transfer) or Letter of Credit (LC).</p></div>
+        <div class="tcard"><div class="ic">📋</div><h4>Order Lead Time</h4><p><strong>Samples:</strong> Dispatched within 24 hours of payment.<br><br><strong>Bulk orders (including packaging and labelling):</strong> 1–2 working days from order confirmation, depending on product and quantity.</p></div>
+        <div class="tcard"><div class="ic">🧾</div><h4>Export Documents</h4><p>Every shipment includes the standard document set listed in our <a onclick="showPage('main');setTimeout(()=>navTo('guide'),80)">Importer's Guide</a>, plus any destination-specific certificates required.</p></div>
+        <div class="tcard"><div class="ic">📦</div><h4>Packaging Standards</h4><p>Default: food-grade multi-layer PP/HDPE bags (25 kg) packed in corrugated cartons. Vacuum-sealed and moisture-proof packing, as well as retail packs, are available on request.</p></div>
+        <div class="tcard"><div class="ic">🔬</div><h4>Quality Assurance</h4><p>Every batch is tested at NABL-accredited labs for pesticide residues, aflatoxins, moisture content, ash content and heavy metals. The COA is shared before shipment.</p></div>
+        <div class="tcard"><div class="ic">🛡️</div><h4>Disputes &amp; Returns</h4><p>Quality claims must be raised within 14 days of port arrival, with a report from an ISO/IEC 17025-accredited lab in the destination country. Claims are handled case by case, with partial credit or a replacement shipment.</p></div>
+      </div>
+    </div></div>
+
+    <!-- Tab: domestic retail -->
+    <div class="panel" id="tab-retail"><div class="wrap">
+      <div class="eyebrow">Domestic Retail · India</div>
+      <h2 class="title">Retail &amp; Bulk Buying <em>from 1 kg</em></h2>
+      <p class="lead">For shops, supermarkets, organic stores and resellers across India. Order turmeric and moringa powder, and moringa capsules, with a GST invoice.</p>
+      <div class="two">
+        <div>
+          <table class="price">
+            <thead><tr><th>Product</th><th>Pack sizes</th><th>Minimum</th></tr></thead>
+            <tbody>
+              <tr><td>🌿 Turmeric Powder<small>Erode, Tamil Nadu</small></td><td>1 kg · 5 kg · 25 kg</td><td>1 kg</td></tr>
+              <tr><td>🌱 Moringa Powder<small>South Tamil Nadu</small></td><td>1 kg · 5 kg · 25 kg</td><td>1 kg</td></tr>
+              <tr><td>💊 Moringa Capsules<small>South Tamil Nadu</small></td><td>60 capsules · 500 mg each</td><td>1 pack</td></tr>
+            </tbody>
+          </table>
+          <p class="note">* Prices are shared on request and depend on quantity and current market rates. GST invoice provided.</p>
+          <div class="tgrid" style="grid-template-columns:1fr 1fr;margin-top:28px">
+            <div class="tcard"><div class="ic">🧾</div><h4>GST Invoice</h4><p>Tax invoice with GSTIN for every order, so you can claim input credit.</p></div>
+            <div class="tcard"><div class="ic">💳</div><h4>Payment</h4><p>UPI or bank transfer. Payment terms are confirmed in your quote.</p></div>
+            <div class="tcard"><div class="ic">🚚</div><h4>Delivery</h4><p>Pan-India courier or transport. Freight is quoted by pincode.</p></div>
+            <div class="tcard"><div class="ic">🔬</div><h4>Quality</h4><p>Lab-tested batches. Report available on request.</p></div>
+          </div>
+        </div>
+        <div class="side"><div class="box">
+          <h4>🛒 Retail Order Request</h4>
+          <p>Minimum 1 kg for powders, 1 pack for capsules. We will call or WhatsApp you with price and delivery details.</p>
+          <div class="est">
+            <select class="in" id="r-product" aria-label="Product" onchange="syncUnit()"><option value="">— Select product —</option><option>Turmeric Powder</option><option>Moringa Powder</option><option>Moringa Capsules</option></select>
+            <div class="qrow"><input class="in" type="number" id="r-qty" placeholder="Quantity (min 1)" min="1" aria-label="Quantity"/>
+              <select class="in" id="r-unit" aria-label="Unit"><option value="kg">kg</option><option value="packs">packs</option></select></div>
+            <input class="in" id="r-shop" placeholder="Shop / business name *" aria-label="Shop name"/>
+            <input class="in" id="r-name" placeholder="Your name *" aria-label="Your name"/>
+            <input class="in" type="tel" id="r-phone" placeholder="Phone / WhatsApp *" aria-label="Phone"/>
+            <input class="in" type="email" id="r-email" placeholder="Email (optional)" aria-label="Email"/>
+            <input class="in" id="r-city" placeholder="City and state" aria-label="City and state"/>
+            <input class="in" id="r-gstin" placeholder="GSTIN (optional)" aria-label="GSTIN"/>
+            <textarea class="in" id="r-message" rows="3" placeholder="Full delivery address and pincode…" aria-label="Address"></textarea>
+            <button class="btn btn-gold" id="r-btn" onclick="handleRetail()" style="justify-content:center">Send Retail Inquiry →</button>
+            <div class="ok" id="r-ok" style="color:var(--earth);background:rgba(28,23,18,.06)"></div>
+          </div>
+        </div></div>
+      </div>
+    </div></div>
+  </div><!-- /pageOrders -->
+
+  <!-- ═════════ FOOTER (shared) ═════════ -->
   <footer>
-    <div class="footer-logo" onclick="showPage('main')"><img src="Primary logo Dark.png" alt="Lucky Aura Origins logo" class="brand-logo-img"/><span class="brand-text">Lucky Aura <span style="color:var(--turmeric)">Origins</span></span></div>
-    <div class="footer-mid">Lucky Aura Origins LLP <br>121/1, AKD Garden, Reddiyarpalayam, <br> Pondicherry, India <br>
-  <span class="footer-reg"><span>IEC: AANFL6073D</span><span>, GSTIN: 34AANFL6073D1ZA</span></span>
-  <br>© 2026 Lucky Aura Origins. All rights reserved.</div>
-    <div class="footer-right">
-      <a href="mailto:export@luckyauraorigins.com" style="color:var(--turmeric);text-decoration:none;display:block;margin-bottom:4px;">export@luckyauraorigins.com</a>
-      <a href="https://wa.me/919940111809" style="color:rgba(247,242,232,0.35);text-decoration:none;">+91 9940 111 809</a>
+    <div class="wrap">
+      <div class="f-grid">
+        <div><a class="logo" onclick="showPage('main')"><img src="Primary logo Dark.png" alt="Lucky Aura Origins logo" style="height:38px"/><span class="brand">Lucky Aura <span>Origins</span><sup class="tm">™</sup></span></a>
+          <p>Premium Erode turmeric and South Indian moringa, exported with batch-wise lab reports and complete documentation.</p></div>
+        <div><h5>Explore</h5><ul>
+          <li><a onclick="navTo('products')">Products</a></li><li><a onclick="navTo('process')">Process</a></li><li><a onclick="navTo('guide')">Importer's Guide</a></li><li><a onclick="navTo('markets')">Markets</a></li><li><a onclick="navTo('faq')">FAQ</a></li></ul></div>
+        <div><h5>Orders</h5><ul>
+          <li><a onclick="showPage('orders','pricing')">Request a Quote</a></li><li><a onclick="showPage('orders','terms')">Payment &amp; Terms</a></li><li><a onclick="showPage('orders','retail')">Domestic Retail</a></li></ul></div>
+        <div><h5>Contact</h5><ul>
+          <li><a href="mailto:export@luckyauraorigins.com">export@luckyauraorigins.com</a></li><li><a href="https://wa.me/919940111809">+91 9940 111 809</a></li><li><a>121/1, AKD Garden, Reddiyarpalayam,<br>Pondicherry, India - 605010</a></li></ul></div>
+      </div>
+      <div class="f-bot">Lucky Aura Origins LLP · IEC: AANFL6073D · GSTIN: 34AANFL6073D1ZA<br>
+        &copy; 2026 Lucky Aura Origins LLP. All rights reserved. Lucky Aura Origins&trade; is a trademark of Lucky Aura Origins LLP.</div>
     </div>
   </footer>
- 
-</div><!-- end #page-orders -->
 
-<!-- BENEFITS MODAL -->
-<div class="benefit-overlay" id="benefit-overlay" onclick="if(event.target===this)closeBenefits()">
-  <div class="benefit-modal" role="dialog" aria-modal="true" aria-labelledby="benefit-title">
-    <button type="button" class="benefit-close" onclick="closeBenefits()" aria-label="Close">×</button>
-    <div class="benefit-eyebrow" id="benefit-eyebrow"></div>
-    <h3 class="benefit-title" id="benefit-title"></h3>
-    <ul class="benefit-list" id="benefit-list"></ul>
-    <p class="benefit-note">Information is general and not a medical claim. Labelling and permitted claims vary by destination market.</p>
-    <button type="button" class="sidebar-cta" onclick="closeBenefits()">Close</button>
+  <!-- MODAL -->
+  <div class="overlay" id="overlay" onclick="if(event.target===this)closeBenefits()">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="m-title">
+      <button class="x" onclick="closeBenefits()" aria-label="Close">×</button>
+      <div class="org" id="m-org"></div><h3 id="m-title"></h3><ul id="m-list"></ul>
+      <p class="note" style="margin:18px 0">Information is general and not a medical claim. Labelling and permitted claims vary by destination market.</p>
+      <button class="btn btn-gold" onclick="closeBenefits()" style="width:100%;justify-content:center">Close</button>
+    </div>
   </div>
-</div>
- 
-<!-- FIXED BUTTONS (always visible) -->
-<button class="quote-float" onclick="showPage('orders','pricing')">Request a Quote</button>
-<a class="wa-float" href="https://wa.me/919940111809?text=Hi%20Lucky%20Aura%20Origins%2C%20I%20am%20interested%20in%20your%20products." target="_blank" rel="noopener" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">💬</a>
 
-<script>
-/* ── PAGE SWITCHER ── */
-function showPage(page, tab, noScroll){
-  const main=document.getElementById('page-main');
-  const orders=document.getElementById('page-orders');
-  const navMainLinks=document.getElementById('nav-main-links');
-  const navBackBtn=document.getElementById('nav-back-btn');
-  const navCta=document.querySelector('.nav-cta');
-  const mobToggle=document.getElementById('mob-toggle');
- 
-  if(page==='orders'){
-    main.classList.add('hidden');
-    orders.classList.remove('hidden');
-    closeMobNav();
-    navMainLinks.style.display='none';
-    navBackBtn.style.display='block';
-    navCta.style.display='none';
-    mobToggle.style.display='none';
-    document.title='Orders & Quotes — Lucky Aura Origins';
-    window.scrollTo({top:0,behavior:'smooth'});
-    // Switch to requested tab if specified
-    const t = (tab==='terms') ? 'terms' : 'pricing';
-    const tabIndex = (t==='terms') ? 1 : 0;
-    document.querySelectorAll('.otab-panel').forEach(p=>p.classList.remove('active'));
-    document.querySelectorAll('.otab').forEach(b=>b.classList.remove('active'));
-    document.getElementById('otab-'+t).classList.add('active');
-    document.querySelectorAll('.otab')[tabIndex].classList.add('active');
-    setTimeout(()=>{
-      document.querySelectorAll('#page-orders .reveal').forEach(el=>{
-        revealObs.observe(el);
+  <a class="wa" href="https://wa.me/919940111809?text=Hi%20Lucky%20Aura%20Origins%2C%20I%20am%20interested%20in%20your%20products." target="_blank" rel="noopener" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">💬</a>
+
+  <script>
+  /* ── helpers ── */
+  const $=id=>document.getElementById(id);
+  const val=id=>($(id)?$(id).value.trim():'');
+  const KEY='cd835231-1581-4aa7-bb47-43f1559eee9a';
+
+  /* ── pages ── */
+  function closeNav(){$('navLinks').classList.remove('open');$('burger').setAttribute('aria-expanded','false');}
+  function toggleNav(){const o=$('navLinks').classList.toggle('open');$('burger').setAttribute('aria-expanded',o);}
+  function hashFor(page,tab){return page==='orders'?'#orders/'+(['terms','retail'].includes(tab)?tab:'pricing'):'';}
+  function pushHash(h,replace){
+    const url=h||(location.pathname+location.search);
+    try{replace?history.replaceState(null,'',url):history.pushState(null,'',url);}
+    catch(e){/* some previews block history changes; navigation still works */}
+  }
+  function render(page,tab,keepScroll){
+    closeNav();
+    const orders=page==='orders';
+    $('pageMain').classList.toggle('hidden',orders);
+    $('pageOrders').classList.toggle('hidden',!orders);
+    $('navLinks').style.display=orders?'none':'';
+    $('navBack').style.display=orders?'block':'none';
+    $('navCta').style.display=orders?'none':'';
+    $('burger').style.display=orders?'none':'';
+    document.title=orders?'Orders & Quotes — Lucky Aura Origins':'Lucky Aura Origins — Premium Turmeric & Moringa from South India';
+    if(orders) setTab(['terms','retail'].includes(tab)?tab:'pricing');
+    if(!keepScroll) window.scrollTo({top:0,behavior:'smooth'});
+    setTimeout(observe,60);
+  }
+  function showPage(page,tab,keepScroll){
+    const target=hashFor(page,tab),cur=/^#orders/.test(location.hash)?location.hash:'';
+    if(target!==cur) pushHash(target);
+    render(page,tab,keepScroll);
+  }
+  /* Back / Forward buttons and direct links like yoursite.com/#orders/retail */
+  function route(){
+    const m=location.hash.match(/^#orders(?:\/(pricing|terms|retail))?$/);
+    if(m) render('orders',m[1]||'pricing',false); else render('main',null,true);
+  }
+  window.addEventListener('popstate',route);
+
+  function navTo(id){
+    closeNav();
+    const open=!$('pageOrders').classList.contains('hidden');
+    if(open) showPage('main',null,true);
+    setTimeout(()=>{const el=$(id);if(el)el.scrollIntoView({behavior:'smooth'});},open?80:0);
+  }
+  function setTab(t){
+    document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id==='tab-'+t));
+    document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===t));
+  }
+  function switchTab(t){setTab(t);pushHash('#orders/'+t,true);window.scrollTo({top:document.querySelector('.tabs').offsetTop-70,behavior:'smooth'});}
+  function quoteFor(product){
+    showPage('orders','pricing');
+    setTimeout(()=>{const s=$('est-product');if(s)s.value=product;},80);
+  }
+  function syncUnit(){$('r-unit').value=/capsule/i.test($('r-product').value)?'packs':'kg';}
+
+  /* ── form sender ── */
+  async function send(payload,btn,box,ok,fail,label){
+    btn.disabled=true;btn.textContent='Sending…';
+    try{
+      const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(Object.assign({access_key:KEY},payload))});
+      const data=await res.json();
+      if(!data.success) throw new Error(data.message);
+      box.style.display='block';box.textContent=ok;return true;
+    }catch(e){
+      box.style.display='block';box.textContent=fail;return false;
+    }finally{btn.disabled=false;btn.textContent=label;}
+  }
+  async function handleContact(){
+    const name=val('f-name'),email=val('f-email');
+    if(!name||!email){alert('Please fill in your name and email.');return;}
+    const ok=await send({subject:'New Export Inquiry from '+name,from_name:'Lucky Aura Origins Website',name,email,company:val('f-company'),country:val('f-country'),product:val('f-product'),message:val('f-message'),replyto:email},
+      $('f-btn'),$('f-ok'),'✅ Thank you for reaching out. We will review your inquiry and respond within 24 hours. For urgent matters, please contact us on WhatsApp at +91 9940 111 809.','⚠️ Could not send. Please email export@luckyauraorigins.com or use WhatsApp.','Send Inquiry →');
+    if(ok) ['f-name','f-company','f-email','f-country','f-product','f-message'].forEach(i=>$(i).value='');
+  }
+  async function handleQuote(){
+    const product=val('est-product'),kgs=val('est-kgs'),name=val('q-name'),email=val('q-email'),country=val('q-country'),extra=val('q-message');
+    if(!product||!kgs){alert('Please select a product and enter the quantity.');return;}
+    if(!name||!email){alert('Please fill in your name and email.');return;}
+    const message=`Product: ${product}\nQuantity: ${kgs} kg\nDestination: ${country||'-'}\n\n${extra||'(no additional message)'}`;
+    const ok=await send({subject:'New Quote Request: '+product+' ('+kgs+' kg) from '+name,from_name:'Lucky Aura Origins – Orders Page',name,email,country,product,message,replyto:email},
+      $('q-btn'),$('q-ok'),'✅ Thank you. We have received your quote request and will respond within 24 hours. For urgent matters, WhatsApp us at +91 9940 111 809.','⚠️ Could not send. Please email export@luckyauraorigins.com or use WhatsApp.','Send Inquiry →');
+    if(ok) ['est-product','est-kgs','q-name','q-email','q-country','q-message'].forEach(i=>$(i).value='');
+  }
+  async function handleRetail(){
+    const product=val('r-product'),qty=val('r-qty'),unit=val('r-unit'),shop=val('r-shop'),name=val('r-name'),phone=val('r-phone'),email=val('r-email'),city=val('r-city'),gstin=val('r-gstin'),extra=val('r-message');
+    if(!product||!qty){alert('Please select a product and enter the quantity.');return;}
+    if(Number(qty)<1){alert('Minimum retail order is 1 kg (or 1 pack for capsules).');return;}
+    if(!shop||!name||!phone){alert('Please fill in shop name, your name and phone.');return;}
+    const message=`DOMESTIC RETAIL ORDER\nShop: ${shop}\nContact: ${name} · ${phone}\nCity/State: ${city||'-'}\nGSTIN: ${gstin||'-'}\nProduct: ${product}\nQuantity: ${qty} ${unit}\n\n${extra||'(no address given)'}`;
+    const payload={subject:'Retail Inquiry: '+product+' ('+qty+' '+unit+') from '+shop,from_name:'Lucky Aura Origins – Retail Tab',name,phone,product,message};
+    if(email){payload.email=email;payload.replyto=email;}
+    const ok=await send(payload,$('r-btn'),$('r-ok'),'✅ Thank you. We have received your retail request and will call or WhatsApp you within 24 hours.','⚠️ Could not send. Please WhatsApp us at +91 9940 111 809.','Send Retail Inquiry →');
+    if(ok) ['r-product','r-qty','r-shop','r-name','r-phone','r-email','r-city','r-gstin','r-message'].forEach(i=>$(i).value='');
+  }
+
+  /* ── benefits modal ── */
+  const BENEFITS={
+    'turmeric-fingers':{origin:'Erode, Tamil Nadu',title:'Turmeric Fingers',items:['Natural source of curcumin, the key active compound in turmeric','Whole polished fingers keep flavour, colour and aroma until grinding','Ideal for spice processors who grind to their own specification','Longer shelf life than powder when stored dry','Traditionally used in food, wellness and Ayurvedic products']},
+    'turmeric-powder':{origin:'Erode, Tamil Nadu',title:'Turmeric Powder',items:['Curcumin content of 3–5% as per lab report','Deep golden colour for food, spice blends and sauces','Ready to use for nutraceutical, capsule and supplement brands','Traditionally valued for antioxidant properties','COA provided with every batch']},
+    'moringa-powder':{origin:'South Tamil Nadu',title:'Moringa Powder',items:['Naturally rich in iron, vitamin C and plant protein','Contains antioxidants and essential amino acids','Works in smoothies, teas, capsules, snacks and baked goods','A popular superfood ingredient in Europe and GCC markets','Halal documentation available']},
+    'moringa-seeds':{origin:'South Tamil Nadu',title:'Moringa Seeds',items:['Dried and cleaned, ready for further processing','Source material for moringa oil and seed-based products','Traditionally used in food and wellness applications','Suited to wholesalers, oil extractors and cosmetic-ingredient makers','Lab reports available on request']}
+  };
+  function openBenefits(k){
+    const b=BENEFITS[k];if(!b)return;
+    $('m-org').textContent=b.origin;$('m-title').textContent=b.title;
+    $('m-list').innerHTML=b.items.map(i=>'<li>'+i+'</li>').join('');
+    $('overlay').classList.add('open');
+  }
+  function closeBenefits(){$('overlay').classList.remove('open');}
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeBenefits();});
+
+  /* ── ticker: duplicate content for a seamless loop ── */
+  (function(){const t=$('track');t.innerHTML+=t.innerHTML;})();
+
+  /* ── reveal + counters ── */
+  const io=new IntersectionObserver(es=>es.forEach(e=>{
+    if(!e.isIntersecting)return;
+    e.target.classList.add('in-view');
+    const n=e.target.querySelector('.stat-num');if(n&&!n.dataset.done)count(n);
+    io.unobserve(e.target);
+  }),{threshold:.12});
+  function observe(){document.querySelectorAll('.reveal:not(.in-view)').forEach(el=>io.observe(el));}
+  function count(el){
+    el.dataset.done=1;
+    const end=+el.dataset.count,suf=el.dataset.suffix||'',t0=performance.now(),dur=1200;
+    (function tick(t){const p=Math.min((t-t0)/dur,1);el.textContent=Math.round(end*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(tick);})(t0);
+  }
+
+    /* ── motion helpers ── */
+  (function(){
+    document.querySelectorAll('.reveal').forEach(el=>{
+      const i=Array.prototype.indexOf.call(el.parentNode.children,el);
+      el.style.setProperty('--d',(i%4)*0.1+'s');
+    });
+    const bar=document.createElement('div');bar.id='progress';document.body.appendChild(bar);
+    const nav=document.querySelector('nav');
+    function onScroll(){
+      const h=document.documentElement.scrollHeight-innerHeight;
+      bar.style.transform='scaleX('+(h>0?Math.min(scrollY/h,1):0)+')';
+      nav.classList.toggle('scrolled',scrollY>10);
+    }
+    addEventListener('scroll',onScroll,{passive:true});onScroll();
+  })();
+
+    /* ── extra effects ── */
+  (function(){
+    /* A. highlight the menu link of the section you are reading */
+    const links={};
+    document.querySelectorAll('.nav-links a').forEach(a=>{
+      const m=(a.getAttribute('onclick')||'').match(/navTo\('(\w+)'\)/);
+      if(m) links[m[1]]=a;
+    });
+    const spy=new IntersectionObserver(es=>es.forEach(e=>{
+      if(!e.isIntersecting)return;
+      Object.values(links).forEach(a=>a.classList.remove('active'));
+      if(links[e.target.id]) links[e.target.id].classList.add('active');
+    }),{rootMargin:'-40% 0px -55% 0px'});
+    Object.keys(links).forEach(id=>{const el=document.getElementById(id);if(el)spy.observe(el);});
+
+    /* B. process timeline fills as you scroll */
+    const steps=document.querySelector('.steps'),stepEls=[...document.querySelectorAll('.step')];
+    function timeline(){
+      if(!steps)return;
+      const r=steps.getBoundingClientRect(),narrow=matchMedia('(max-width:1000px)').matches;
+      if(narrow){
+        stepEls.forEach(s=>s.classList.toggle('lit',s.getBoundingClientRect().top<innerHeight*0.8));
+      }else{
+        const p=Math.max(0,Math.min(1,(innerHeight*0.85-r.top)/(innerHeight*0.45)));
+        steps.style.setProperty('--p',p);
+        stepEls.forEach((s,i)=>s.classList.toggle('lit',p>=(i+0.3)/stepEls.length));
+      }
+    }
+
+    /* C. back-to-top button */
+    const top=document.createElement('button');
+    top.id='toTop';top.type='button';top.setAttribute('aria-label','Back to top');top.textContent='↑';
+    top.onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+    document.body.appendChild(top);
+
+    function onScroll2(){top.classList.toggle('show',scrollY>600);timeline();}
+    addEventListener('scroll',onScroll2,{passive:true});addEventListener('resize',timeline);onScroll2();
+  })();
+    /* ── journey map + before/after slider ── */
+  (function(){
+    const ba=document.getElementById('ba');
+    if(ba){const r=ba.querySelector('input');r.addEventListener('input',()=>ba.style.setProperty('--pos',r.value+'%'));}
+    /* people who turned motion off: no travelling dots */
+    if(matchMedia('(prefers-reduced-motion:reduce)').matches) document.querySelectorAll('.ship').forEach(c=>c.remove());
+  })();
+
+    /* ── page effects ── */
+  (function(){
+    if(matchMedia('(prefers-reduced-motion:reduce)').matches){document.querySelectorAll('.eyebrow,.title').forEach(el=>el.classList.add('in-view'));return;}
+    const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+
+    /* headings animate in when they scroll into view */
+    const hio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in-view');hio.unobserve(e.target);}}),{threshold:.6});
+    document.querySelectorAll('.eyebrow,.title').forEach(el=>hio.observe(el));
+
+    /* hero photos parallax */
+    const hero=document.getElementById('hero');
+    if(hero){
+      let t=false;
+      const upd=()=>{t=false;const p=Math.min(Math.max(scrollY/Math.max(hero.offsetHeight,1),0),1);hero.style.setProperty('--py',p.toFixed(3));};
+      addEventListener('scroll',()=>{if(!t){t=true;requestAnimationFrame(upd);}},{passive:true});
+    }
+
+    /* slider: stop the pulse after first drag */
+    const ba=document.getElementById('ba');
+    if(ba)ba.querySelector('input').addEventListener('input',()=>ba.classList.add('used'),{once:true});
+
+    if(!fine)return;   /* tilt and magnetic only for mouse users, not phones */
+
+    /* cards: spotlight + gentle 3D tilt (event delegation so tab changes still work) */
+    document.addEventListener('mousemove',e=>{
+      const c=e.target.closest&&e.target.closest('.card,.pcard:not(.cta)');
+      if(!c)return;
+      const r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+      c.style.setProperty('--mx',x+'px');c.style.setProperty('--my',y+'px');
+      c.classList.add('tilting');
+      c.style.transform='perspective(800px) rotateX('+((.5-y/r.height)*6).toFixed(2)+'deg) rotateY('+((x/r.width-.5)*6).toFixed(2)+'deg) translateY(-4px)';
+    });
+    document.addEventListener('mouseout',e=>{
+      const c=e.target.closest&&e.target.closest('.card,.pcard');
+      if(c&&!c.contains(e.relatedTarget)){c.classList.remove('tilting');c.style.transform='';}
+    });
+
+    /* magnetic buttons: they lean toward the cursor */
+    document.querySelectorAll('.hero-cta .btn,.nav-right .btn,#navCta').forEach(b=>{
+      b.addEventListener('mousemove',e=>{
+        const r=b.getBoundingClientRect();
+        b.style.translate=((e.clientX-r.left-r.width/2)*.18).toFixed(1)+'px '+((e.clientY-r.top-r.height/2)*.28).toFixed(1)+'px';
       });
-    },50);
-  } else {
-    orders.classList.add('hidden');
-    main.classList.remove('hidden');
-    navMainLinks.style.display='';
-    navBackBtn.style.display='none';
-    navCta.style.display='';
-    mobToggle.style.display='';
-    document.title='Lucky Aura Origins — Premium Turmeric & Moringa from South India';
-    if(!noScroll) window.scrollTo({top:0,behavior:'smooth'});
-  }
-}
- 
-/* ── SECTION NAVIGATION (works from both pages) ── */
-function navTo(e,id){
-  if(e) e.preventDefault();
-  const ordersOpen=!document.getElementById('page-orders').classList.contains('hidden');
-  closeMobNav();
-  if(ordersOpen) showPage('main',null,true);
-  setTimeout(()=>{
-    const el=document.getElementById(id);
-    if(el) el.scrollIntoView({behavior:'smooth'});
-  }, ordersOpen?60:0);
-}
- 
-/* ── ORDERS TAB SWITCHER ── */
-function switchOrderTab(id,btn){
-  document.querySelectorAll('.otab-panel').forEach(p=>p.classList.remove('active'));
-  document.querySelectorAll('.otab').forEach(b=>b.classList.remove('active'));
-  document.getElementById('otab-'+id).classList.add('active');
-  btn.classList.add('active');
-  window.scrollTo({top:document.querySelector('.orders-tabs-bar').offsetTop-62,behavior:'smooth'});
-}
- 
- 
-/* ── CONTACT FORM SUBMIT ── */
-async function handleSubmit(){
-  const v = id => document.getElementById(id).value.trim();
-  const name=v('f-name'), email=v('f-email'), company=v('f-company'),
-        country=v('f-country'), product=v('f-product'), message=v('f-message');
- 
-  if(!name||!email){alert('Please fill in your name and email.');return;}
- 
-  const btn=document.querySelector('.form-submit');
-  const box=document.getElementById('form-success');
-  btn.disabled=true; btn.textContent='Sending…';
- 
-  // Email via Web3Forms
-  try{
-    const res = await fetch('https://api.web3forms.com/submit',{
-      method:'POST',
-      headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body:JSON.stringify({
-        access_key:'cd835231-1581-4aa7-bb47-43f1559eee9a',
-        subject:'New Export Inquiry from '+name,
-        from_name:'Lucky Aura Origins Website',
-        name, email, company, country, product, message,
-        replyto: email
-      })
+      b.addEventListener('mouseleave',()=>{b.style.translate='';});
     });
-    const data = await res.json();
-    if(!data.success) throw new Error(data.message);
-    box.style.display='block';
-    box.textContent="✅ Thank you for reaching out. We will review your inquiry and respond within 24 hours. For urgent matters, please contact us on WhatsApp at +91 9940 111 809.";
-    document.querySelectorAll('#contact .form-input, #contact .form-textarea').forEach(el=>el.value='');
-  }catch(err){
-    box.style.display='block';
-    box.textContent='⚠️ Could not send. Please email export@luckyauraorigins.com or use WhatsApp.';
-  }
-  btn.disabled=false; btn.textContent='Send Inquiry →';
-}
- 
-/* ── ORDERS PAGE INQUIRY ── */
-async function handleOrderInquiry(){
-  const v = id => document.getElementById(id).value.trim();
-  const product=v('est-product'), kgs=v('est-kgs');
-  const name=v('q-name'), email=v('q-email'), country=v('q-country'), extra=v('q-message');
- 
-  if(!product || !kgs){alert('Please select a product and enter the quantity.');return;}
-  if(!name || !email){alert('Please fill in your name and email.');return;}
- 
-  const message =
-`Product: ${product}
-Quantity: ${kgs} kg
-Destination: ${country || '-'}
- 
-${extra || '(no additional message)'}`;
- 
-  const btn = document.getElementById('q-btn');
-  const box = document.getElementById('q-success');
-  btn.disabled = true; btn.textContent = 'Sending…';
- 
-  try{
-    const res = await fetch('https://api.web3forms.com/submit',{
-      method:'POST',
-      headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body:JSON.stringify({
-        access_key:'cd835231-1581-4aa7-bb47-43f1559eee9a',
-        subject:'New Quote Request: '+product+' ('+kgs+' kg) from '+name,
-        from_name:'Lucky Aura Origins – Orders Page',
-        name, email, country, product, message,
-        replyto: email
-      })
+  })();
+
+      /* ── menu links: number them so they can animate one after another ── */
+  document.querySelectorAll('.nav-links li').forEach((li,i)=>li.style.setProperty('--i',i));
+
+    /* ── logo name: split into letters so they can load in one by one ── */
+  (function(){
+    if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+        document.querySelectorAll('nav .brand,footer .brand').forEach(b=>{
+      let n=0;
+      b.setAttribute('aria-label',b.textContent.replace('™','').trim());
+      (function walk(node){
+        Array.from(node.childNodes).forEach(c=>{
+          if(c.nodeType===3){
+            const f=document.createDocumentFragment();
+            Array.from(c.textContent).forEach(ch=>{
+              if(ch===' '||ch==='\n'){f.appendChild(document.createTextNode(' '));return;}
+              const s=document.createElement('span');
+              s.className='ch';s.setAttribute('aria-hidden','true');s.style.setProperty('--n',n++);s.textContent=ch;f.appendChild(s);
+            });
+            c.replaceWith(f);
+          }else if(c.nodeType===1&&!c.classList.contains('tm'))walk(c);
+        });
+      })(b);
     });
-    const data = await res.json();
-    if(!data.success) throw new Error(data.message);
-    box.style.display='block';
-    box.textContent="✅ Thank you. We have received your quote request and will respond within 24 hours. For urgent matters, WhatsApp us at +91 9940 111 809.";
-    ['est-product','est-kgs','q-name','q-email','q-country','q-message'].forEach(id=>document.getElementById(id).value='');
-  }catch(err){
-    console.error('Order inquiry error:', err);
-    box.style.display='block';
-    box.textContent='⚠️ Could not send ('+(err.message||'network error')+'). Please email export@luckyauraorigins.com or use WhatsApp.';
-  }
-  btn.disabled=false; btn.textContent='Send Inquiry →';
-}
- 
-/* ── PRODUCT BENEFITS ── */
-const BENEFITS = {
-  'turmeric-fingers': {
-    origin: 'Erode, Tamil Nadu',
-    title: 'Turmeric Fingers',
-    items: [
-      'Natural source of curcumin, the key active compound in turmeric',
-      'Whole polished fingers keep flavour, colour and aroma until grinding',
-      'Ideal for spice processors who grind to their own specification',
-      'Longer shelf life than powder when stored dry',
-      'Traditionally used in food, wellness and Ayurvedic products'
-    ]
-  },
-  'turmeric-powder': {
-    origin: 'Erode, Tamil Nadu',
-    title: 'Turmeric Powder',
-    items: [
-      'Curcumin content of 3–5% as per lab report',
-      'Deep golden colour for food, spice blends and sauces',
-      'Ready to use for nutraceutical, capsule and supplement brands',
-      'Traditionally valued for antioxidant properties',
-      'COA provided with every batch'
-    ]
-  },
-  'moringa-powder': {
-    origin: 'South Tamil Nadu',
-    title: 'Moringa Powder',
-    items: [
-      'Naturally rich in iron, vitamin C and plant protein',
-      'Contains antioxidants and essential amino acids',
-      'Works in smoothies, teas, capsules, snacks and baked goods',
-      'A popular superfood ingredient in Europe and GCC markets',
-      'Halal documentation available'
-    ]
-  },
-  'moringa-seeds': {
-    origin: 'South Tamil Nadu',
-    title: 'Moringa Seeds',
-    items: [
-      'Dried and cleaned, ready for further processing',
-      'Source material for moringa oil and seed-based products',
-      'Traditionally used in food and wellness applications',
-      'Suited to wholesalers, oil extractors and cosmetic-ingredient makers',
-      'Lab reports available on request'
-    ]
-  }
-};
- 
-function openBenefits(key){
-  const b = BENEFITS[key];
-  if(!b) return;
-  document.getElementById('benefit-eyebrow').textContent = b.origin;
-  document.getElementById('benefit-title').textContent = b.title;
-  document.getElementById('benefit-list').innerHTML = b.items.map(i => '<li>'+i+'</li>').join('');
-  document.getElementById('benefit-overlay').classList.add('open');
-}
-function closeBenefits(){
-  document.getElementById('benefit-overlay').classList.remove('open');
-}
-document.addEventListener('keydown', e => { if(e.key==='Escape') closeBenefits(); });
- 
-/* ── MOBILE NAV ── */
-function closeMobNav(){
-  const nl=document.getElementById('nav-main-links');
-  const tg=document.getElementById('mob-toggle');
-  nl.style.cssText='';
-  nl.dataset.open='0';
-  // keep the main links hidden while the orders page is open
-  if(!document.getElementById('page-orders').classList.contains('hidden')) nl.style.display='none';
-  if(tg) tg.setAttribute('aria-expanded','false');
-}
-function toggleMobNav(){
-  const nl=document.getElementById('nav-main-links');
-  const tg=document.getElementById('mob-toggle');
-  if(nl.dataset.open==='1'){ closeMobNav(); }
-  else{
-    Object.assign(nl.style,{display:'flex',flexDirection:'column',position:'fixed',top:'62px',left:'0',right:'0',background:'var(--warm-white)',padding:'20px 24px',borderBottom:'1px solid var(--border)',gap:'20px',zIndex:'99'});
-    nl.dataset.open='1';
-    tg.setAttribute('aria-expanded','true');
-  }
-}
- 
-/* ── SCROLL REVEAL ── */
-const revealObs=new IntersectionObserver(entries=>{
-  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});
-},{threshold:0.1});
-document.querySelectorAll('.reveal').forEach(el=>revealObs.observe(el));
- 
-/* ── NAV SHRINK ── */
-window.addEventListener('scroll',()=>{
-  if(window.innerWidth<=900) return;
-  const nav=document.querySelector('nav');
-  nav.style.padding=window.scrollY>40?'14px 60px':'20px 60px';
-});
-</script>
-</body>
-</html>
+  })();
+
+    /* ── keyboard: menu and text links can be reached with Tab and opened with Enter ── */
+  document.querySelectorAll('a[onclick]:not([href])').forEach(a=>{
+    a.tabIndex=0;a.setAttribute('role','link');
+    a.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();a.click();}});
+  });
+
+      /* ── logo area: on the Orders page the name gets a little smaller on phones so the Back button fits ── */
+  (function(){
+    const po=document.getElementById('pageOrders'),nv=document.querySelector('nav');
+    if(!po||!nv)return;
+    const sync=()=>nv.classList.toggle('on-orders',!po.classList.contains('hidden'));
+    new MutationObserver(sync).observe(po,{attributes:true,attributeFilter:['class']});sync();
+  })();
+
+      /* ── footer logo: start its motion when the footer scrolls into view ── */
+  (function(){
+    const fl=document.querySelector('footer .logo');
+    if(!fl)return;
+    if(!('IntersectionObserver' in window)){fl.classList.add('live');return;}
+    new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){fl.classList.add('live');o.disconnect();}}),{threshold:.2}).observe(fl);
+  })();
+  
+  observe();
+  if(/^#orders/.test(location.hash)) route();
+  </script>
+  </body>
+  </html>
