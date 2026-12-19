@@ -716,7 +716,8 @@
 
 /* ═══════════ SPEED-UP (delete this block to go back) ═══════════ */
   #hero::before,#hero::after{filter:none;}
-  #hero h1 em{animation:shimmer 7s linear 3 forwards;}
+    @keyframes shimmerOnce{from{background-position:100% 0;}to{background-position:0% 0;}}
+  #hero h1 em{animation:shimmerOnce 3.5s ease-in-out 3 alternate both;}
 
   @keyframes flipOnce{0%,100%{transform:none;}40%{transform:perspective(320px) rotateX(-90deg);}}
   @keyframes shineOnce{from{background-position:100% 0;}to{background-position:0% 0;}}
@@ -2169,7 +2170,7 @@
       return _q();
     };
   })();
-  
+
   observe();
   if(/^#orders/.test(location.hash)) route();
   </script>
